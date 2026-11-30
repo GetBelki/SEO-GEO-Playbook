@@ -4,10 +4,16 @@ title: Organic traffic drop
 description: A decision flow for a fall in organic or AI-referred traffic — rule out measurement breaks, date it against Google updates, split by device, country, brand and query type, then test directories, lost queries, satisfaction, indexing, AI Overview launches per market, AI referral shifts by page type, platform-side citation shifts such as ChatGPT dropping Reddit, structural surface changes, branded CTR lost to a missing favicon, country-section losses from cross-country canonicalisation, paid CTR falling too, skewed industry decline figures, mid-rollout tremors and security tools serving 4xx to bots — and don't disavow tool-flagged links.
 tags: [seo, traffic-drop, diagnosis, search-console, ga4, core-update, measurement, ai-overviews, links, chatgpt, reddit, favicon, hreflang, canonicals, paid-search, server-logs]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-03T08:00:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-11-03T08:01:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-11-30T15:38:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-11-30T15:39:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: ser-ctr-2026
+    resource: "https://seranking.com/blog/google-organic-ctr-benchmarks/"
+    title: "SE Ranking, Google organic CTR study 2026 (2026-11-30; Search Console data, 33,553 sites, 1,282,933 non-branded query-month observations, 5 countries)"
+  - id: g-traffic-drops
+    resource: "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+    title: "Google Search Central, Debugging drops in Google Search traffic (read 2026-11-26)"
   - id: seocrawl-ai-vs-organic
     resource: "https://seocrawl.ai/blog/ai-traffic-vs-organic-search-study"
     title: "SEOcrawl AI (David Kaufmann), AI traffic vs Google organic in 2026 (2026-10-23; 16,661 sites in Search Console, 3,949 in GA4; vendor's own users; report PDF read too)"
@@ -163,7 +169,7 @@ Use this page when organic clicks, organic sessions or AI-referred sessions fall
 
 ## 1. Is it a measurement break?
 - **num=100.** Search Console impressions fell from about 10 Sep 2025, mostly on desktop, and average position improved without a real ranking change; 87.7 % of 319 properties saw a drop.[^brodie-num100] Use 13 Sep 2025 as the first clean day.
-- **Impression inflation** from 13 May 2025 until April 2026, from a bug Google acknowledged; clicks unaffected.[^ignite-news][^nz-aimeas] Annotate the whole period; impressions across its end aren't comparable.
+- **Impression inflation** from 13 May 2025 until 27 April 2026[^ser-ctr-2026], from a bug Google acknowledged; clicks unaffected.[^ignite-news][^nz-aimeas] Annotate the whole period; impressions across its end aren't comparable.
 - **Untagged AI.** After the GPT-6 rollout (from ~9 Oct 2026) reported ChatGPT traffic fell 22–57 % across datasets while Direct rose; a fix began on 15 Oct. A GA4 bug zeroed traffic on 1 Sep 2026.[^ignite-news] Server logs date the ChatGPT UTM bug 7–16 Oct 2026: ChatGPT-attributed visits fell 68–74 % in logs and 20–60 % in GA4. Even outside such bugs, 96–99 % of ChatGPT citation clicks arrive without a referrer and rely on `utm_source=chatgpt.com`. *Measured, server logs vs GA4, several sites.*[^nz-aimeas] Read AI referrals with logs ([analytics](../measure/analytics.md), [AI visibility tracking](../measure/ai-visibility-tracking.md)).
 - **Bots in Direct.** One site had 409,000 Direct sessions with 198 engaged; AI-traced sessions were 0.003 % of Direct.[^gm-direct]
 - **Own breaks.** A session bug inflated sessions by 20–37 % for a month; a paused feed made paid revenue in that window no baseline.[^field-notes]
@@ -196,6 +202,18 @@ Core rollouts take about 12–19 days; several overlapped (March 2024 core and s
 - **Decay or drop?** A practitioner audit rule calls a page decaying when its clicks fall 30 % or more between two consecutive 3-month periods (pages with at least 20 clicks before); a two-period comparison can't see slow declines or separate seasonality. *Practitioner.*[^mlseo-content-audit] (ML for SEO sells courses.) Pages that decay one by one point at content; whole directories at the section ([scaling content and templates](scaling-content-and-templates.md#11-content-audit-rules)).
 - **Bots blocked by your own security tools.** A first-party log dashboard found a security tool returning HTTP 406 to Googlebot and every AI bot; Search Console Crawl Stats didn't show it (unreliable for large domains). *Practitioner talk (Rachel Anderson), relayed.*[^lr-techseo] **Do:** report status codes per bot from server logs and alert on any 4xx served to verified bots ([AI crawlers and controls](../technical/ai-crawlers-and-controls.md), [diagnostic tests](../measure/diagnostic-tests.md)).
 - **Links: don't disavow by tool score.** Google has "no notion" of toxic links (Mueller); disavow only with "a considerable number of spammy, artificial, or low-quality links" that caused or will likely cause a manual action. Illyes found no case where negative SEO really caused a drop. In a poll 38 % of SEOs still disavow; anecdotes include one site −60 % after a tool-driven disavow and a test disavow whose dip reversed. *Google statements relayed by a vendor; poll and anecdotes.*[^ah-toxic] **Do:** check Search Console's Manual actions report; only if there is one, look for exact-match anchor patterns ([links and digital PR](../channels/links-and-digital-pr.md), [spam policies](../technical/technical-foundations.md#11-links-and-spam-policies)).
+
+## 5. Google's own debugging procedure
+- **First split by shape.** If impressions and clicks both fell, look at the causes Google lists: an algorithmic update, a technical issue (crawling, indexing, serving, a stray noindex), a security issue, a spam issue or manual action, seasonality or changing interest, or a site move. If impressions held but clicks fell, look at the title link, snippet and competing rich results ([titles and snippets](../technical/titles-and-snippets.md)). Also check Search Console's Data Anomalies page for a logging error. *Official.*[^g-traffic-drops]
+- **Then narrow it down:**
+  1. Set the date range to the last 16 months to see whether the drop repeats every year.
+  2. Compare the last 3 months with the previous period and with the same period last year, and click through queries, pages, countries, devices and search appearances.
+  3. Check web, Images, Video and News separately.
+  4. Sort the Pages table by clicks difference; for a site-wide drop open the Page indexing report, for a group of pages inspect a few URLs.
+  5. Check the main queries in Google Trends to see whether demand fell everywhere.
+
+  *Official.*[^g-traffic-drops]
+- **Read position changes by size.** A small drop (e.g. position 2 to 4) may recover without action, so don't rework a page that was doing well; a large drop (e.g. top 10 to position 29) calls for a site-wide self-assessment. Changes can take days to months to show, recovery isn't guaranteed, and a drop may not mean anything is wrong with the content. A site move can take a few weeks to settle on a medium-sized site. *Official.*[^g-traffic-drops]
 
 Related: [core update recovery](core-update-recovery.md), [Google ranking](../how-it-works/google-ranking.md), [diagnostic tests](../measure/diagnostic-tests.md), [conflicts](../reference/conflicts.md).
 
@@ -231,3 +249,5 @@ Related: [core update recovery](core-update-recovery.md), [Google ranking](../ho
 [^sp-zero-click-2026]: SparkToro, 2026-06-09: Similarweb US desktop+mobile web panel, Jan–Apr 2026, 68.01 % zero-click, Google app excluded; relays Ahrefs tracker (75,000+ opted-in domains): Google's share of traffic −8 points Jun 2025–May 2026.
 [^mlseo-content-audit]: ML for SEO, 2026-10-24: rule order, first match wins; decay = clicks −30 % or more between two consecutive 3-month Search Console periods (≥20 clicks earlier); striking distance = position 4–20 with ≥200 impressions; thin = <300 words with demand; prune if <10 clicks, <200 impressions, <20 sessions and no key events. Demonstrated on a synthetic 24-URL site.
 [^seocrawl-ai-vs-organic]: SEOcrawl AI, 2026-10-23, blog post and 32-page report: Search Console clicks for 16,661 sites (Sep 2025 – Aug 2026 vs the year before) and GA4 AI-referred sessions for 3,949 sites (Mar 2025 – Aug 2026); sites are the vendor's own users who opted in, not a random sample; AI traffic counted only by referrer, so a floor. Google clicks −15.0 % in total, median site −20.1 %, 69 % of sites down, impressions +0.4 %; AI sessions +44.6 %, 0.36 % of all sessions, 1.25 per 100 Google organic sessions; assistant shares Mar–Aug 2026: ChatGPT 83.3 %, Gemini 6.0 %, Perplexity 4.7 %, Claude 3.7 %, Copilot 2.1 %. Ecommerce and retail (1,581 sites): median Google clicks −15 %, 70 % of sites down, 1.99 AI visits per 100 Google visits, AI referrals +54 % (76 % of sites grew), ChatGPT 90.4 % of AI referrals.
+[^g-traffic-drops]: Google Search Central, Debugging drops in Google Search traffic, read 2026-11-26: causes (algorithmic update, technical, security, spam, seasonality and interest, site moves); procedure (main chart, last 16 months, compare last 3 months to previous period and year over year, each search type, average position as secondary, pages sorted by clicks difference, Google Trends, Data Anomalies page); small vs large position drops; changes can take days to months, no guarantee of recovery.
+[^ser-ctr-2026]: SE Ranking (sells SEO tools), 2026-11-30: Search Console data for 33,553 sites, 1,282,933 monthly observations (one site, query, month, country, device), non-branded queries with ≥50 monthly impressions, US, France, Germany, Spain, Netherlands; medians, Jan–Apr 2025 vs May–Aug 2026, chosen to avoid the Search Console reporting error of 13 May 2025 – 27 April 2026 (linked to Google's support note). Position 1: 15.9 % → 9.0 % (desktop 16.7 % → 2.1 %, mobile 15.6 % → 15.2 %); position 2: 5.6 % → 4.0 %; position 3: 4.6 % → 3.0 %. Positions 4+ not reported; causes (AI Overviews, ad grouping, AI Overview citations counted as position 1, bot impressions on desktop) are hypotheses.

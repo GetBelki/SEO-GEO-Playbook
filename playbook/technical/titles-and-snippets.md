@@ -4,10 +4,13 @@ title: Titles and snippets
 description: How often Google rewrites titles and meta descriptions, where titles and descriptions are worth hand-writing (including meta descriptions as Gemini grounding text on category and home pages), why content length has no target, answer-first openings and the first ~500 words, self-explanatory headings, tables plus a prose conclusion, which changes count as a content update, and editorial headlines on guide pages (H1 vs title) — with the FAQ/HowTo schema advice and keyword-appended titles not adopted.
 tags: [seo, geo, title-tags, meta-descriptions, snippets, content-length, on-page, headings, headlines, tables, grounding, freshness, ecommerce]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-03T08:02:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-11-03T08:03:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-11-30T15:38:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-11-30T15:39:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: ser-ctr-2026
+    resource: "https://seranking.com/blog/google-organic-ctr-benchmarks/"
+    title: "SE Ranking, Google organic CTR study 2026 (2026-11-30; Search Console data, 33,553 sites, 1,282,933 non-branded query-month observations, 5 countries)"
   - id: seocrawl-ctr
     resource: "https://seocrawl.ai/blog/click-through-rate"
     title: "SEOcrawl AI, Click-through rate guide (2026-10-03; relays First Page Sage, Sep 2026)"
@@ -114,6 +117,8 @@ What goes into titles, meta descriptions and the opening of a page, how much Goo
 - **Do:** on buying guides and magazine pages, write a descriptive H1 headline with the topic in its first 8 words, a summary sentence under it, and a link to the category hub ([comparison and guides](../page-types/comparison-and-guides.md), [section 4](#4-answer-first-openings)). For Discover, use large images ([Google Discover](../channels/google-discover.md)).
 
 ## 10. CTR by position, with and without an AI answer
+- **Measured on real Search Console data:** for non-branded queries on 33,553 sites in five countries (including Germany), the median CTR at position 1 fell from 15.9 % (Jan–Apr 2025) to 9.0 % (May–Aug 2026); position 2 from 5.6 % to 4.0 %, position 3 from 4.6 % to 3.0 %. Almost all of the fall was on desktop (position 1: 16.7 % → 2.1 %); mobile barely moved (15.6 % → 15.2 %). *Measured, vendor data (SE Ranking); causes not tested.*[^ser-ctr-2026]
+- **Split by device before judging a CTR drop**, and forecast with your own recent CTR for similar queries; without enough data, use about 9 %, 4 % and 3 % for positions 1–3. *Measured, vendor data.*[^ser-ctr-2026]
 - One CTR model puts position 1 at 22.6 % without an AI answer on the page and 3.6 % with one (7.1 % blended); position 2 at 10.2 % vs 1.4 %; position 3 at 5.8 % vs 0.8 %. *Measured, relayed; sample and method not stated.*[^seocrawl-ctr] Old "position 1 gets ~30 %" rules of thumb no longer hold.
 - **Do:** judge a page's CTR against queries of the same type (branded or not, with or without an AI answer, same device), not against a site-wide average.
 
@@ -132,3 +137,4 @@ Related: [category pages](../page-types/category-pages.md), [product pages](../p
 [^gn-article]: Barry Adams, 2025-02-10: the "perfectly optimised" news article — headline up to 110 characters for the on-page/article headline (not the `<title>`), first 8 words carry most weight, summary sentence after the H1, question subheads, consistent links to topic hubs, large Discover images. Publisher-focused practitioner advice.
 [^lr-seoweek]: Lily Ray, 2025-05-08, her summary of SEO Week 2025 talks; this item is Michael King's statement that clicks rose when Search Console keywords were appended to titles. No data given.
 [^seocrawl-ctr]: SEOcrawl AI, 2026-10-03: relays First Page Sage, "Google CTR by Ranking Position" (Sep 2026; sample and method not stated): position 1 at 7.1 % blended, 22.6 % without an AI answer, 3.6 % with one; position 2 10.2 % vs 1.4 %; position 3 5.8 % vs 0.8 %.
+[^ser-ctr-2026]: SE Ranking (sells SEO tools), 2026-11-30: Search Console data for 33,553 sites, 1,282,933 monthly observations (one site, query, month, country, device), non-branded queries with ≥50 monthly impressions, US, France, Germany, Spain, Netherlands; medians, Jan–Apr 2025 vs May–Aug 2026, chosen to avoid the Search Console reporting error of 13 May 2025 – 27 April 2026 (linked to Google's support note). Position 1: 15.9 % → 9.0 % (desktop 16.7 % → 2.1 %, mobile 15.6 % → 15.2 %); position 2: 5.6 % → 4.0 %; position 3: 4.6 % → 3.0 %. Positions 4+ not reported; causes (AI Overviews, ad grouping, AI Overview citations counted as position 1, bot impressions on desktop) are hypotheses.

@@ -1,5 +1,23 @@
 # Log
 
+## 2026-11-30
+
+**Update** — Human review: the 5 pages changed by the SE Ranking CTR update stamped `verified` again (Martin Aberastegue).
+**Update** — Added SE Ranking's organic CTR study (2026-11-30; Search Console data, 33,553 sites, non-branded, five countries): titles-and-snippets section 10 (median CTR at positions 1–3 in early 2025 vs mid-2026; the fall is almost all desktop); the Search Console impression bug now has its end date, 27 April 2026, in search-console, traffic-drop and the timeline. Changed pages lost their `verified` stamp.
+**Lint** — 0 errors, 0 warnings; all section anchors, footnotes and sources resolve.
+
+## 2026-11-26
+
+**Update** — Human review: the 4 pages changed by the Google ranking docs update stamped `verified` again (Martin Aberastegue).
+**Update** — Added three Google Search Central pages linked from the ranking hub: traffic-drop section 5 (Google's debugging procedure), core-update-recovery section 9 (feedback and dispute routes), google-ranking section 16 (Google's own list of ranking systems, current and retired). The hub itself names no systems and isn't cited. Changed pages lost their `verified` stamp.
+**Lint** — 0 errors, 0 warnings; all section anchors, footnotes and sources resolve.
+
+## 2026-11-25
+
+**Update** — Human review: reference/google-updates-timeline stamped `verified` again (Martin Aberastegue).
+**Update** — Google updates timeline synced with the Search Status Dashboard: November 2026 core update (10–24 Nov) and the December 2026 core update (announced 24 Nov, release in December) added; core-update count and overlap pattern updated. reference/google-updates-timeline lost its `verified` stamp.
+**Lint** — 0 errors, 0 warnings; all section anchors, footnotes and sources resolve.
+
 ## 2026-11-17
 
 **Update** — Human review: ai-assistants and sources-and-confidence stamped `verified` again (Martin Aberastegue).

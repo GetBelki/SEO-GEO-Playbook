@@ -4,8 +4,8 @@ title: Sources and confidence
 description: The research sources, what each is good for, the six-level confidence scale, how to read research, and what not to adopt.
 tags: [sources, confidence, research, method]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-17T10:28:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-11-17T10:28:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-11-30T15:38:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-11-30T15:39:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
   - id: seocrawl
@@ -212,7 +212,7 @@ A claim relayed by a secondary source (an agency blog citing a study) says "rela
 
 Related: [conflicts register](conflicts.md), [glossary](glossary.md), [Google updates timeline](google-updates-timeline.md).
 
-[^official-docs]: Vendor docs, read 2026-10-27; per-page update dates on [technical foundations](../technical/technical-foundations.md) and [AI crawlers and controls](../technical/ai-crawlers-and-controls.md).
+[^official-docs]: Added 2026-11-30: SE Ranking's organic CTR study (vendor data, Search Console, 33,553 sites) is cited on the pages that use it. Added 2026-11-26: Google's ranking systems guide, traffic-drop debugging guide and ranking feedback page. Vendor docs, read 2026-10-27; per-page update dates on [technical foundations](../technical/technical-foundations.md) and [AI crawlers and controls](../technical/ai-crawlers-and-controls.md).
 [^seer]: Seer Interactive, read 2026-10-28: 12 posts, Jun – Oct 2026; listing pages 4–17 not opened.
 [^gsqi]: GSQi, read 2026-10-28: 11 posts, Dec 2025 – Oct 2026.
 [^stoy]: Lazarina Stoy, read 2026-10-28: 9 posts, republished 2026-10-22/25.

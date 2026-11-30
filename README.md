@@ -60,11 +60,11 @@ pie showData
     title Claims by confidence label
     "Measured" : 436
     "Practitioner" : 428
-    "Official" : 120
+    "Official" : 128
     "Inference" : 67
     "From the leak" : 48
     "Patent" : 39
-    "From code" : 29
+    "From code" : 33
 ```
 
 Most rules rest on measured studies or practitioner experience, and many measured studies come from vendors who sell a related tool; the label says so (*vendor data*). Official documentation tells you what a vendor says its systems do, not what works best. Leak, code and patent claims name real mechanisms whose current weight is unknown.

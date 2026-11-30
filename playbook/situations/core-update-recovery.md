@@ -4,10 +4,13 @@ title: Core update recovery
 description: What to do after losing visibility in a Google core update — confirm the dates and wait out mid-rollout tremors, compare clicks in clean windows, find the loss by directory and page type, compare with what winners and losers share (including intrusive ads and sister sites), treat indexing as a quality signal, tell spam and manual actions from core (feed-generated templates, site reputation abuse), avoid rewrites that only win briefly, watch brand demand and unlinked mentions, and expect the loss to carry into AI answers.
 tags: [seo, core-update, spam-update, recovery, quality, google, diagnosis, brand, pruning, manual-actions, ai-overviews, chatgpt, discover]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-10-29T09:15:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-10-29T09:22:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-11-26T11:16:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-11-26T11:16:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: g-ranking-feedback
+    resource: "https://developers.google.com/search/docs/ranking/submit-feedback"
+    title: "Google Search Central, Submit feedback about ranking changes (last updated 2026-11-24)"
   - id: chuleta-timelines
     resource: "https://newsletter.chuletaseo.com/p/google-admite-que-el-seo-se-nota"
     title: "Chuleta SEO (Emilio Rodríguez García), Google admite que el SEO se nota (2026-10-22; Spanish newsletter relaying Gary Illyes at Search Central Live Barcelona)"
@@ -172,6 +175,11 @@ Pruning inside a category can hurt its head terms: clients who deleted low-perfo
 - **Audit with fixed rules.** Flag decay (clicks down 30 % or more between two consecutive 3-month periods, for pages with at least 20 clicks before), striking distance and thin pages with demand, then decide redirect, merge, update or prune in a fixed order. *Practitioner.*[^mlseo-content-audit] (ML for SEO sells courses.) Rules and the pruning order: [scaling content and templates](scaling-content-and-templates.md#11-content-audit-rules).
 - **Do:** for each lost section, ask what it offers that competitors don't; if the answer is nothing, add own data, tests or tools before rewriting text.
 
+## 9. Feedback and dispute routes
+- **Feedback on an update** goes through Search Console's "Submit Feedback" button after a change announced on the Search Status Dashboard, tagged with the update (e.g. `#NovemberCoreUpdate2026`) and with queries, country, example URLs, competing URLs and the impact. Google reviews it in aggregate to find systemic problems; it doesn't adjust individual URLs. *Official.*[^g-ranking-feedback]
+- **Disputes exist only for specific actions:** a manual-action reconsideration request after fixing every affected page, a counterfeit-goods appeal, a SafeSearch reconsideration (wait 2–3 months after fixes, since classifiers take that long to reprocess), a DMCA counter notice, and, for UK and EEA sites excluded from the index, the CMA and DMA appeals. *Official.*[^g-ranking-feedback]
+- **Do:** file update feedback when a competitor ranks with scraped or clearly worse content, but plan recovery on your own pages ([section 1](#1-confirm-and-measure-cleanly)); use a dispute route only when Search Console shows an action.
+
 Related: [Google ranking](../how-it-works/google-ranking.md), [traffic drop](traffic-drop.md), [seasonal peaks](seasonal-peaks.md), [diagnostic tests](../measure/diagnostic-tests.md).
 
 [^status]: Google Search Status Dashboard, Ranking history and incident pages (`https://status.search.google.com/incidents/<id>`), read 2026-10-27. Durations are rounded to whole days except under one day. End of the Oct 2023 spam update is logged 19 Oct 22:15 PT; its note says complete as of 20 Oct.
@@ -202,3 +210,4 @@ Related: [Google ranking](../how-it-works/google-ranking.md), [traffic drop](tra
 [^srp-commodity-content]: SERPrecon, 2026-10-15: relays Google's generative-AI guide ("non-commodity content"), Danny Sullivan via Search Engine Journal and John Mueller (2019); Google hasn't said commodity content is penalised or that a commodity score exists; de-commoditising procedure. Vendor sells a commodity-scoring tool; no validation data.
 [^mlseo-content-audit]: ML for SEO, 2026-10-24: rule order, first match wins; decay = clicks −30 % or more between two consecutive 3-month Search Console periods (≥20 clicks earlier); striking distance = position 4–20 with ≥200 impressions; thin = <300 words with demand; prune if <10 clicks, <200 impressions, <20 sessions and no key events. Demonstrated on a synthetic 24-URL site.
 [^chuleta-timelines]: Chuleta SEO, 2026-10-22, Spanish, read in full; claims translated. Paraphrases Gary Illyes at Search Central Live Barcelona (no direct quote or recording given): new page discovered in ~20 hours, existing page re-crawled ~30 days, link signals processed in minutes to 3 weeks, title updates 1–2 days, site migration 1–3 months, core-update recovery 3–6 months (up to a year); the author notes the steps add up. Also relays a Cloudflare–OpenAI discovery pilot ("hundreds of millions" of pages, no method) and Bing's Topics Portfolio beta.
+[^g-ranking-feedback]: Google Search Central, Submit feedback about ranking changes, last updated 2026-11-24: Search Console "Submit Feedback" after a dashboard-announced change, tagged like "#NovemberCoreUpdate2026", with queries, country, example and competing URLs and impact; reviewed in aggregate, no manual adjustments for individual URLs; dispute routes: manual-action reconsideration, counterfeit-goods appeal, SafeSearch reconsideration (wait 2–3 months after fixes), DMCA counter notice, UK CMA indexing appeal (from 2026-12-17), EU DMA appeal.
