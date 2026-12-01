@@ -7,16 +7,16 @@ A sourced knowledge base for search (SEO) and AI-search visibility (GEO), writte
 You can drop it into any project as a reference that you or your AI agent can rely on. Every claim cites its source and says how strong the evidence is. Where sources disagree, the disagreement is written down instead of quietly settled.
 
 - **36 pages** grouped by task: page types, situations, channels, technical, measurement
-- **51 rules** on one page ([start here](playbook/start-here.md)), each linked to its evidence
+- **52 rules** on one page ([start here](playbook/start-here.md)), each linked to its evidence
 - **36 diagnostic tests** you can repeat on your own data
 - **29 conflicts** where sources disagree, each with the positions, a reading and a working rule
-- **~480 footnoted sources**: vendor documentation from Google, OpenAI, Anthropic and others; Google's web.dev performance course; measured studies and clickstream panels; leak and trial documents; patents; and practitioner research on SEO, analytics, performance and machine-learning methods
+- **~490 footnoted sources**: vendor documentation from Google, OpenAI, Anthropic and others; Google's web.dev performance course; measured studies and clickstream panels; leak and trial documents; patents; and practitioner research on SEO, analytics, performance and machine-learning methods
 
 ## How the topics fit together
 
 ```mermaid
 flowchart TD
-    START["Start here<br/>51 rules on one page"]
+    START["Start here<br/>52 rules on one page"]
 
     subgraph DO["Do"]
         PT["Page types<br/>product · category · comparison/guide · homepage/brand"]
@@ -58,9 +58,9 @@ Every claim carries one of seven confidence labels. Across the playbook, they br
 ```mermaid
 pie showData
     title Claims by confidence label
-    "Measured" : 436
+    "Measured" : 439
     "Practitioner" : 428
-    "Official" : 128
+    "Official" : 133
     "Inference" : 67
     "From the leak" : 48
     "Patent" : 39

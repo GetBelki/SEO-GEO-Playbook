@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-01
+
+**Update** — Human review: the 4 pages changed by the Search Console AI reports update stamped `verified` again (Martin Aberastegue).
+**Update** — Added Google's 2026-12-01 Search Console announcement (read in full in a browser): search-console section 23 (generative AI reports for AI Overviews, AI Mode and Discover, now with clicks and CTR; AI query groups with impression share; platform properties and property groups), a pointer in ai-visibility-tracking section 5, start-here rule 52, glossary +1. The playbook had no coverage of these reports before. Changed pages lost their `verified` stamp.
+**Lint** — 0 errors, 0 warnings; all section anchors, footnotes and sources resolve.
+
 ## 2026-11-30
 
 **Update** — Human review: the 5 pages changed by the SE Ranking CTR update stamped `verified` again (Martin Aberastegue).

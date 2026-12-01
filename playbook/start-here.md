@@ -1,11 +1,11 @@
 ---
 type: Guide
 title: Start here
-description: The playbook on one page — 51 rules for SEO, AI-search visibility and measurement, each with its confidence level and a link to the evidence, plus where to go next by task.
+description: The playbook on one page — 52 rules for SEO, AI-search visibility and measurement, each with its confidence level and a link to the evidence, plus where to go next by task.
 tags: [start-here, rules, seo, geo, measurement, ecommerce]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-10-29T11:50:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-10-29T11:56:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T14:16:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-01T14:26:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
   - id: playbook
@@ -84,6 +84,7 @@ The playbook on one page, for an ecommerce site in any market. Each rule ends wi
 49. **Build redirect maps by fuzzy matching, check partial matches by hand, and send no-match URLs to 404 or 410, not the homepage.** *Practitioner.* → [migration](situations/migration.md#9-fuzzy-matched-redirect-maps)
 50. **Count retrieved, cited and named separately:** assistants left half to three quarters of the pages they retrieved uncited. *Measured, vendor data, small sample.* → [AI visibility tracking](measure/ai-visibility-tracking.md#20-retrieved-cited-and-named-are-different-counts)
 51. **Each month, pull AI Mode follow-ups from Search Console with a pronoun filter, and fix the pages they land on.** *Practitioner; official statement, relayed.* → [test](measure/diagnostic-tests.md#36-rebuild-ai-mode-conversations-from-pronoun-queries)
+52. **Read Google's own AI data first:** Search Console now reports clicks, impressions and CTR from AI Overviews and AI Mode, and impression share by query group; use prompt trackers for the other assistants. *Official.* → [Search Console](measure/search-console.md#23-generative-ai-reports)
 
 ## Crawlers
 21. **Decide AI crawler access per role:** allow search bots and user fetchers; training bots are a business decision. Check robots.txt daily against a written policy. *Official.* → [AI crawlers and controls](technical/ai-crawlers-and-controls.md)

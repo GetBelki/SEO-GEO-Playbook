@@ -4,8 +4,8 @@ title: Glossary
 description: Short definitions of the terms, systems and acronyms used across the playbook — Google systems from the leak and trial, AI-search surfaces, crawlers, feeds and measurement terms — each linked to the page that explains it.
 tags: [glossary, reference, terms]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-10-29T11:50:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-10-29T11:56:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T14:16:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-01T14:26:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
   - id: playbook
@@ -88,6 +88,7 @@ One-line definitions; follow the link for evidence and sources.[^playbook] Terms
 - **Text fragment** — a link ending in `#:~:text=` that opens a page scrolled to the quoted words, as in Gemini's citations. → [analytics](../measure/analytics.md)
 
 ## Measurement
+- **Impression share (AI query group)** — in Search Console, the share of AI Overviews and AI Mode answers for a group of similar queries that linked to your site at least once, shown in 20-point bands. → [Search Console](../measure/search-console.md#23-generative-ai-reports)
 - **num=100** — a results parameter Google stopped supporting in September 2025; Search Console impressions fell and average position improved without real change. → [Search Console](../measure/search-console.md)
 - **Zero-click** — a search that ends without a click to any site; about 68 % of US Google searches in early 2026, with rates differing by method and country. → [conflicts](conflicts.md#how-high-is-zero-click)
 - **Poisoned SERP** — a rank-tracker capture that doesn't match what users see. → [rank tracking](../measure/rank-tracking.md)
