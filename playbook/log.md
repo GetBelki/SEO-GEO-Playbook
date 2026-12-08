@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-08
+
+**Update** — Human review: reference/google-updates-timeline stamped `verified` again (Martin Aberastegue).
+**Update** — Timeline: December 2026 spam update added (released 2026-12-08 00:29 PST, global, all languages, up to a week); the December 2026 core update still has no release entry. reference/google-updates-timeline lost its `verified` stamp.
+**Lint** — 0 errors, 0 warnings; all section anchors, footnotes and sources resolve.
+
 ## 2026-12-01
 
 **Update** — Human review: the 4 pages changed by the Search Console AI reports update stamped `verified` again (Martin Aberastegue).
