@@ -1,13 +1,16 @@
 ---
 type: Guide
 title: How Google's AI features pick sources
-description: AI Overviews, AI Mode and Gemini — Google's official "still SEO" line, schema and AI citations, grounding from ranking (FastSearch), passage citation, top-10 overlap, fan-out depth, how users behave, ads and citation UI, personalisation, when AI Overviews trigger, the click loss by position, how often answers change, the grounding word budget, reading from the index, uncited Knowledge Graph facts, Personal Intelligence, Pew's click data and how easily thinly covered questions sway AI answers.
+description: AI Overviews, AI Mode and Gemini — Google's official "still SEO" line, schema and AI citations, grounding from ranking (FastSearch), passage citation, top-10 overlap, fan-out depth, how users behave, ads and citation UI, personalisation, when AI Overviews trigger, the click loss by position, how often answers change, the grounding word budget, reading from the index, uncited Knowledge Graph facts, Personal Intelligence, order emails in the agent's memory, Pew's click data and how easily thinly covered questions sway AI answers.
 tags: [seo, geo, google, ai-overviews, ai-mode, gemini, citations, fan-out, ctr, branded-search, grounding, knowledge-graph, personalisation, misinformation]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-12T11:55:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-11-17T10:25:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T12:44:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-09T12:45:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: rs-agent-2027
+    resource: "https://think.resoneo.com/google-agent-2027/"
+    title: "Resoneo, Google's 2027 agent is already in the code (Dec 2026; Google and Chrome code findings, Business Insider memo relayed; references as of 2026-12-04)"
   - id: rs-personal
     resource: "https://think.resoneo.com/ai-mode-personalization/"
     title: "Resoneo, What Google personalises, from the SERP to AI Mode (Nov 2026; Google help docs and blog, internal identifiers)"
@@ -294,6 +297,18 @@ Steve Toth sells a paid research membership; the measurements below are his vend
 - **A personal layer sits on top** for eligible users (18+, history on): Gmail, Calendar, purchases and bookings can add brands already bought or a booked hotel. It is thinnest in the EEA, the UK and Switzerland. *Official docs, relayed.*[^rs-personal]
 - **Do:** measure AI visibility signed out for the shared layer ([AI visibility tracking](../measure/ai-visibility-tracking.md)); add schema markup to order and shipping emails, and offer the "Add to preferred sources" button. *Practitioner recommendation.*[^rs-personal]
 
+## 19. The order email writes the brand into the agent's memory
+- **What personalises Google's AI.** Google's code lists 129 sources; 65 concern consumers: 39 sources (Gmail, Calendar, Drive, Photos, Search, YouTube and Chrome history, Wallet, contacts, apps the user connects, conversations in Gemini, AI Mode and Ask Maps, Maps activity, on-device phone context) and 26 profiles Google writes from them, among them a shopping profile from Shopping searches, a Wallet profile and "durable facts". Consent is planned per product and per source: AI Mode, the Gemini app and the phone don't read the same data. *From code.*[^rs-agent-2027]
+- **Order emails become records.** On Pixel 10, Magic Cue's model turns emails into typed records:
+  - An order or shipping confirmation becomes an "Order from <merchant>" record with status, items, total, tracking number, carrier and delivery date.
+  - A product named with a brand or model gets a product record; generic items ("socks") stay a plain order line.
+  - Loyalty numbers and coupon codes are tied to the brand.
+  - Newsletters, sales and coupon expiries become "Promotion" events.
+
+  On the server side, Google draws purchases and brand and merchant affinity from Gmail, reading the email's schema.org markup when there is one and rebuilding the fields otherwise. Google plans to replace Magic Cue with Gemini's Proactive Assistance in December 2027. *From code (model instructions).*[^rs-agent-2027]
+- **Memory carries over.** AI Mode keeps standing instructions ("Budget is $4K") for the answers that follow. *From code.*[^rs-agent-2027]
+- **Do:** in confirmation and shipping emails, name the brand, product model and variant in full, include the loyalty number, and add schema.org order markup (see also [section 18](#18-what-ai-mode-personalises)). *Inference from code; the source's recommendation.* These features run in the US first.
+
 Related: [Google ranking](google-ranking.md), [AI assistants](ai-assistants.md), [shopping surfaces](shopping-surfaces.md), [AI crawlers and controls](../technical/ai-crawlers-and-controls.md), [comparison pages and guides](../page-types/comparison-and-guides.md).
 
 [^google-ai-guide]: Google generative-AI optimization guide, updated 2026-07-10.
@@ -342,3 +357,4 @@ Related: [Google ranking](google-ranking.md), [AI assistants](ai-assistants.md),
 [^st-gemini]: Steve Toth, undated guide, read 2026-10-29: 47 Gemini conversations (32 signed in, 15 signed out); 389 citation spans; vendor data.
 [^rs-aio-aimode]: Resoneo, Oct 2026: internal schemas (how obtained not stated): Query Result Service sends query and fan-outs to ~100 providers across 138 result types, ranked by RankLab signals before the writing system (magi); 9 source types, only LINKED_SOURCE is a page link; Knowledge Graph facts keep a URL only if marked REQUIRES_CITATION; 21 commerce result types (price insights, review summaries, merchant status); Google-Extended does not remove a site from AI Overviews or AI Mode. Two single-case tests (Natzir Turrado, DEJAN, Oct 2026) saw uncited Knowledge Graph facts.
 [^rs-personal]: Resoneo, Nov 2026: Google help pages and blog posts plus internal identifiers: AI Mode's web tools use a non-personalised search cache (same results signed in or out in the same context); personal layer for eligible users (18+, history on) from 16 sources incl. Gmail, Calendar, purchases and bookings; personal features fewest in the EEA, UK and Switzerland; preferred sources picked by over 600,000 distinct sources by Aug 2026; recommends schema markup in order and booking emails.
+[^rs-agent-2027]: Resoneo, Dec 2026, read in full 2026-12-09. Relays Business Insider (2026-11-30) on the October 2026 Search roadmap memo. Code findings (strings, settings and lists in Google apps and Chrome; interpretation not verified): 13 agent capabilities with status (5 live, 1 announced, 2 testing, 5 in code); AI Mode connected apps 6 (Jul) to 42 (30 Nov 2026), 9 in help pages; 129 personalisation sources, 65 consumer (39 sources, 26 derived profiles); Magic Cue record types from its model instructions; Wallet "Agents" screen; Search ads limited when an agent searches (late Oct 2026); Gmail Promotions newsletter-to-cart matching; Gemini merchant list 17,715 domains on 2026-11-29 (1,045 .uk, 344 EU extensions); Chrome off-limits lists (~53,000 sensitive sites; 2,144 age-restricted, Sept 2026, in force late Nov); Chrome agent page input (displayed text, up to 32 meta name tags, no JSON-LD except paywall, no Open Graph); covered-button check, native select, OpenSearch or site: fallback, origin-change prompts, English checkout word list, autofill tokens, per-site dropdown scripts (first Dec 2026), FedCM, name+gemini address, CAPTCHA reporting. Vendor-doc items cross-checked by the source: Google-Agent IP ranges, Web Bot Auth test, Signature-Agent header, Claude-Agent IPs, Shopify WebMCP tools since 2026-08-05, Lighthouse Agentic browsing (Chrome 150+), UCP and Business Agent. Advice to merchants is the source's.

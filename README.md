@@ -7,7 +7,7 @@ A sourced knowledge base for search (SEO) and AI-search visibility (GEO), writte
 You can drop it into any project as a reference that you or your AI agent can rely on. Every claim cites its source and says how strong the evidence is. Where sources disagree, the disagreement is written down instead of quietly settled.
 
 - **36 pages** grouped by task: page types, situations, channels, technical, measurement
-- **52 rules** on one page ([start here](playbook/start-here.md)), each linked to its evidence
+- **53 rules** on one page ([start here](playbook/start-here.md)), each linked to its evidence
 - **36 diagnostic tests** you can repeat on your own data
 - **29 conflicts** where sources disagree, each with the positions, a reading and a working rule
 - **~490 footnoted sources**: vendor documentation from Google, OpenAI, Anthropic and others; Google's web.dev performance course; measured studies and clickstream panels; leak and trial documents; patents; and practitioner research on SEO, analytics, performance and machine-learning methods
@@ -16,7 +16,7 @@ You can drop it into any project as a reference that you or your AI agent can re
 
 ```mermaid
 flowchart TD
-    START["Start here<br/>52 rules on one page"]
+    START["Start here<br/>53 rules on one page"]
 
     subgraph DO["Do"]
         PT["Page types<br/>product · category · comparison/guide · homepage/brand"]
@@ -58,13 +58,13 @@ Every claim carries one of seven confidence labels. Across the playbook, they br
 ```mermaid
 pie showData
     title Claims by confidence label
-    "Measured" : 446
-    "Practitioner" : 429
-    "Official" : 134
-    "Inference" : 67
+    "Measured" : 448
+    "Practitioner" : 432
+    "Official" : 136
+    "Inference" : 69
+    "From code" : 57
     "From the leak" : 48
     "Patent" : 39
-    "From code" : 33
 ```
 
 Most rules rest on measured studies or practitioner experience, and many measured studies come from vendors who sell a related tool; the label says so (*vendor data*). Official documentation tells you what a vendor says its systems do, not what works best. Leak, code and patent claims name real mechanisms whose current weight is unknown.

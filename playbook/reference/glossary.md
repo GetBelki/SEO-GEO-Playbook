@@ -4,8 +4,8 @@ title: Glossary
 description: Short definitions of the terms, systems and acronyms used across the playbook — Google systems from the leak and trial, AI-search surfaces, crawlers, feeds and measurement terms — each linked to the page that explains it.
 tags: [glossary, reference, terms]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T14:16:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-01T14:26:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T12:44:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-09T12:45:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
   - id: playbook
@@ -38,6 +38,8 @@ One-line definitions; follow the link for evidence and sources.[^playbook] Terms
 ## Crawlers and controls
 - **Training bot vs search bot vs user fetcher** — separate AI crawler roles; blocking a training bot doesn't remove you from that vendor's answers, blocking the others does. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md)
 - **Google-Extended** — robots.txt token limiting Gemini training and grounding outside Search; not an AI Overviews opt-out. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md)
+- **OpenSearch description** — an XML file, declared on the home page with `<link rel="search">`, that describes a site's own search; Chrome's agent uses it to search the site. → [shopping surfaces](../how-it-works/shopping-surfaces.md#8-a-checkout-chromes-agent-can-finish)
+- **Web Bot Auth** — a request signature that proves an agent's identity, tested by Google; ChatGPT's agent sends a `Signature-Agent` header. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md#agents-in-the-browser-webmcp-and-wafs)
 - **llms.txt** — a proposed file summarising a site for LLMs; no engine is shown to use it, Google Search ignores it. → [sources and confidence](sources-and-confidence.md)
 - **IndexNow** — a protocol that pushes changed URLs to Bing and other participating engines. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md)
 - **nosnippet / data-nosnippet / max-snippet** — Google controls that also limit how content appears in AI features. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md)
@@ -63,6 +65,7 @@ One-line definitions; follow the link for evidence and sources.[^playbook] Terms
 
 ## Surfaces, personalisation and rendering
 - **Google Discover** — Google's personalised feed of articles; volatile, rewards strong images and headlines; a bonus channel for editorial content. → [Google Discover](../channels/google-discover.md)
+- **Magic Cue** — the Pixel's on-device assistant that turns emails and messages into records (orders, products, loyalty numbers, promotions); planned to give way to Gemini's Proactive Assistance. → [Google AI features](../how-it-works/google-ai-features.md#19-the-order-email-writes-the-brand-into-the-agents-memory)
 - **Preferred Sources** — a Google feature letting users favour publishers; global since April 2026, influencing AI Overviews and AI Mode since May 2026. → [Google ranking](../how-it-works/google-ranking.md)
 - **Personal Intelligence** — AI Mode personalisation from connected Google data (Gmail, Photos); it changes which brands appear. → [Google AI features](../how-it-works/google-ai-features.md)
 - **bfcache** — the browser's back/forward cache; instant back navigation, broken by `no-store` on HTML and many single-page-app setups. → [performance and caching](../technical/performance-and-caching.md)
@@ -91,6 +94,7 @@ One-line definitions; follow the link for evidence and sources.[^playbook] Terms
 - **Impression share (AI query group)** — in Search Console, the share of AI Overviews and AI Mode answers for a group of similar queries that linked to your site at least once, shown in 20-point bands. → [Search Console](../measure/search-console.md#23-generative-ai-reports)
 - **num=100** — a results parameter Google stopped supporting in September 2025; Search Console impressions fell and average position improved without real change. → [Search Console](../measure/search-console.md)
 - **Zero-click** — a search that ends without a click to any site; about 68 % of US Google searches in early 2026, with rates differing by method and country. → [conflicts](conflicts.md#how-high-is-zero-click)
+- **udm** — a Google search URL parameter that opens one view of the results, e.g. `udm=14` web results without the AI Overview, `udm=50` AI Mode, `udm=18` forums. → [rank tracking](../measure/rank-tracking.md#8-googles-udm-views-for-manual-checks)
 - **Poisoned SERP** — a rank-tracker capture that doesn't match what users see. → [rank tracking](../measure/rank-tracking.md)
 - **Prompt tracking** — running a fixed set of prompts through AI engines repeatedly to measure citations and mentions. → [diagnostic tests](../measure/diagnostic-tests.md#9-prompt-tracking-per-engine)
 - **Exposure / behaviour / outcomes** — a monthly read of AI visibility, branded search and Direct, and orders together. → [diagnostic tests](../measure/diagnostic-tests.md#11-monthly-read-exposure-behaviour-outcomes)

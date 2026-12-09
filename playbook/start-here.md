@@ -4,8 +4,8 @@ title: Start here
 description: The playbook on one page — 52 rules for SEO, AI-search visibility and measurement, each with its confidence level and a link to the evidence, plus where to go next by task.
 tags: [start-here, rules, seo, geo, measurement, ecommerce]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T14:16:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-01T14:26:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T12:44:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-09T12:45:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
   - id: playbook
@@ -49,6 +49,7 @@ The playbook on one page, for an ecommerce site in any market. Each rule ends wi
 15. **Fix Merchant Center before building other feeds.** ChatGPT's product carousels mostly mirror Google Shopping results. *Measured, relayed.* → [shopping surfaces](how-it-works/shopping-surfaces.md)
 16. **Aim for the top of the AI shortlist** — most shoppers accept it as given and pick the first product. *Measured, usability study.* → [shopping surfaces](how-it-works/shopping-surfaces.md)
 17. **Keep return, support and policy data in Merchant Center and make markup match the feed.** Agent checkout depends on it. *Practitioner, official announcement.* → [shopping surfaces](how-it-works/shopping-surfaces.md)
+53. **Make checkout finishable by an agent:** cart and checkout on one origin, native buttons and selects that nothing covers, standard autocomplete tokens, guest checkout and no CAPTCHA by default. *From code.* → [shopping surfaces](how-it-works/shopping-surfaces.md#8-a-checkout-chromes-agent-can-finish)
 
 ## Beyond your own site
 18. **Most AI citations are third-party: audit and refresh your listings, marketplaces, reviews and affiliate placements.** *Measured.* → [third-party presence](channels/third-party-presence.md)

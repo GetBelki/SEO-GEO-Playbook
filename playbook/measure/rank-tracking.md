@@ -1,13 +1,16 @@
 ---
 type: Checklist
 title: Rank tracking
-description: Why rank trackers drift from Search Console — personalisation, generated and "poisoned" result pages, shallower depth after num=100, AI Overviews that change every ~2 days, AIO citations drifting away from the organic top 10 and cited vs ranking domains across keywords — and how to use them as a trend, not a truth.
+description: Why rank trackers drift from Search Console — personalisation, generated and "poisoned" result pages, shallower depth after num=100, AI Overviews that change every ~2 days, AIO citations drifting away from the organic top 10 cited vs ranking domains across keywords and Google's `udm` views for manual checks — and how to use them as a trend, not a truth.
 tags: [measurement, rank-tracking, search-console, ai-overviews, ai-mode, caveats]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-10-29T08:30:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-10-29T08:47:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T12:44:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-09T12:45:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: rs-udm
+    resource: "https://x.com/5eg/status/2130624681661321565/photo/1"
+    title: "Seg (Resoneo), What each Google udm value opens (X post with table, 2026-12-09; tested in France and the US)"
   - id: intent-engine
     resource: "https://think.resoneo.com/google-intent-engine/"
     title: "Resoneo, What Google is building (Jun 2026; decompiled Google app)"
@@ -44,6 +47,7 @@ What a rank tracker's position still means when no single results page exists, a
 - **If Search Console holds while the tracker drops, question the tracker** before the page. *Measured* — [section 2](#2-generated-result-pages-and-poisoned-captures)
 - **Don't read tracker gains or losses beyond the top 30 across Sept 2025;** the depth changed. *Measured, relayed* — [section 3](#3-tracker-depth-after-num100)
 - **Track organic position, AI Overview citation and AI Mode citation as separate series** for important pages; the overlap between AIO citations and the organic top 10 drifts. *Inference; one-keyword anecdote* — [section 4](#4-how-to-use-trackers), [section 6](#6-aio-citations-drift-from-the-organic-top-10)
+- **Check classic positions with `udm=14` and the AI Mode answer with `udm=50`** for the same query when a tracker and Search Console disagree. *Measured, small test* — [section 8](#8-googles-udm-views-for-manual-checks)
 - **Never read AI Overview presence or citation from one capture;** sample every 2–3 days and report share across many keywords. *Measured, vendor data* — [section 5](#5-ai-overviews-change-every-2-days)
 
 ## 1. No single reference results page
@@ -74,6 +78,15 @@ What a rank tracker's position still means when no single results page exists, a
 - On 29 keywords (US desktop, 2026-10-25) the median overlap between domains cited in the AI Overview and domains in the organic top 10 was 22 %, and 0 % for seven keywords. The organic top 10 also held only 7–9 organic URLs per keyword, because AI Overviews, People Also Ask and video blocks took slots. *Measured, small sample, vendor tool.*[^mlseo-aio-tracker][^mlseo-kw-clustering] MLforSEO sells courses.
 - **Do:** keep AIO citation share as its own weekly series on a fixed keyword set ([AI-visibility tracking](ai-visibility-tracking.md#19-ai-overview-citation-tracking)); position in AI answers is close to random, so track presence, not rank.[^sp-track-ai-visibility]
 
+## 8. Google's udm views for manual checks
+Adding `&udm=N` to a Google search URL opens one view of the results. Tested in France and the US in December 2026: *Measured, one tester, small test.*[^rs-udm]
+- **Regular tabs:** `udm=14` Web (ten blue links, no AI Overview), `udm=50` AI Mode, `udm=39` short videos, `udm=36` Books; Images, Videos, News and Shopping are 2, 7, 12 and 28.
+- **Lesser-known tabs:** `udm=18` forum threads only (Reddit, Quora and others), `udm=1` local finder (list and map), `udm=8` jobs, `udm=51` step-by-step homework answers, `udm=32` trains; `udm=33` buses loaded in France, not yet seen in the US.
+- **Lens (needs an image):** `udm=26` Lens results, `udm=44` visual matches, `udm=48` exact matches (pages using the same image).
+- **EU only:** `udm=10` job sites and `udm=11` places sites, the DMA comparison-site tabs; not available in the US.
+- **Defined but showing the regular page in the test:** 58 Web Guide, 62 Five Ws, 57 Nitrogen (AI Mode experiences such as virtual try-on), 52 Reviews, 54 Events, 55 Trending, 25 Recipes, 27 Kid-friendly, 35 Brand store, 19–23 result "flavors" by tone; also comparison sites for products (9), flights (31) and ground transport (34).
+- **Do:** for one query, compare `udm=14` (classic positions without the AI Overview) with `udm=50` (the AI Mode answer); use `udm=18` to see which forum threads rank for your topics ([third-party presence](../channels/third-party-presence.md)). Results stay personalised and location-dependent ([section 1](#1-no-single-reference-results-page)).
+
 Related: [Search Console](search-console.md), [AI-visibility tracking](ai-visibility-tracking.md), [diagnostic tests](diagnostic-tests.md), [Google AI features](../how-it-works/google-ai-features.md).
 
 [^intent-engine]: Resoneo, "What Google is building", Jun 2026: personalisation signals, rerankers.
@@ -84,3 +97,4 @@ Related: [Search Console](search-console.md), [AI-visibility tracking](ai-visibi
 [^mlseo-aio-tracker]: MLforSEO (Lazarina Stoy), 2026-10-24: 29 keywords, US desktop, 2026-10-25, DataForSEO; median cited/organic domain overlap 22 %, 0 % for seven keywords.
 [^mlseo-kw-clustering]: MLforSEO (Lazarina Stoy), 2026-10-24: organic top 10 yields 7–9 organic URLs per keyword (Google US desktop via DataForSEO, 2026-10-25).
 [^sp-track-ai-visibility]: SparkToro (Rand Fishkin), 2026-05-07: SparkToro x Gumshoe.ai study, 994 runs; position in AI output essentially random (paraphrase).
+[^rs-udm]: Seg (Resoneo), X post with a table image, 2026-12-09, read in a browser: `&udm=N` values tested in France and the US in December 2026; which loaded with results, which were not available (EU-only DMA tabs in the US) and which still showed the regular page. One tester, no repeat runs stated.
