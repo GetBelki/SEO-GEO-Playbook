@@ -2,6 +2,8 @@
 
 ## 2026-12-09
 
+**Update** — Human review: reference/google-updates-timeline stamped `verified` again (Martin Aberastegue).
+**Update** — Timeline: December 2026 spam update complete (8 Dec 00:29 PST to 9 Dec 04:45 PST, about a day; announced as up to a week). The December 2026 core update still has no release entry. reference/google-updates-timeline lost its `verified` stamp.
 **Update** — Human review: the 8 pages changed by the Google 2027 agent and udm update stamped `verified` again (Martin Aberastegue).
 **Update** — Added Resoneo's study of Google's 2027 agent (Dec 2026, read in full; Business Insider memo relayed, the rest from Google and Chrome code) and Seg's table of Google `udm` views (X post, 2026-12-09, tested in France and the US): shopping-surfaces 7 (Google's personal agent: three agents, four paths and six levels to the merchant, budget purchases from authorised merchants, Gemini's merchant list almost without EU domains, newsletters into Google's cart, fewer ads when an agent searches) and 8 (a checkout Chrome's agent can finish), google-ai-features 19 (order emails as records in the agent's memory), ai-crawlers-and-controls (agents ignore robots.txt, agent identity, Chrome's lists of sites closed to agents), analytics 17 (Chrome's agent lands in Direct; orders without a visit), rank-tracking 8 (udm views for manual checks) and a rule, start-here rule 53, glossary +4. Changed pages lost their `verified` stamp.
 **Update** — Human review: the 5 pages changed by the AI-click studies update stamped `verified` again (Martin Aberastegue).
