@@ -4,10 +4,13 @@ title: Sources and confidence
 description: The research sources, what each is good for, the six-level confidence scale, how to read research, and what not to adopt.
 tags: [sources, confidence, research, method]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-30T15:38:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-11-30T15:39:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T11:10:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-09T11:13:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: useo
+    resource: "https://useo.es/clics-ia-search-console/"
+    title: "USEO, AI clicks and CTR in Search Console (2026-12-09)"
   - id: seocrawl
     resource: "https://seocrawl.ai/blog/ai-traffic-vs-organic-search-study"
     title: "SEOcrawl AI, AI traffic vs Google organic 2026 (study and report PDF)"
@@ -186,6 +189,7 @@ A claim relayed by a secondary source (an agency blog citing a study) says "rela
 - **Steve Toth** (stevetoth.ai).[^toth] Recorded sessions (browser traffic captures) of 8 AI search platforms in 277 conversations: what each assistant retrieves, cites and shows, signed in and out; a Search Console method for AI Mode follow-ups; a LinkedIn ranking study. Sells a paid membership, so his data is vendor data; all test conversations were B2B vendor comparisons, not shopping, and per-platform samples are small.
 - **Search Engine Roundtable** (Barry Schwartz).[^seroundtable] Daily news on Google and AI search; used for dated changes it reports with screenshots or named sources, labelled relayed.
 - **SEOcrawl AI** (David Kaufmann).[^seocrawl] SEO and AI-visibility tool vendor; one large study of AI vs Google organic traffic from 16,661 of its own users' sites, plus how-to guides that restate Google's help documentation (used only for the quoted Google wording). Strong on scale and by-industry medians; the sample is self-selected and AI traffic is counted by referrer only.
+- **USEO** (Juan González Villa).[^useo] Spanish SEO consultancy blog; first-hand reading of Search Console's generative AI reports and a 40-property comparison with GA4. Claims translated; own data with an undescribed sample.
 - **Not read:** MobileMoxie (reading stopped). A first ML for SEO reading cited pages that don't exist and was discarded; the source was re-read with every page fetched and every URL checked.
 - **Brodie Clark** (brodieclark.com).[^brodie] Dated sightings of Google and ChatGPT SERP tests, nearly all with screenshots, plus a few how-to articles. Best source for *when a surface changed*. No measured data; notes have no permalinks, only month anchors.
 - **Searchind** (searchind.com).[^searchind] One consultant's ecommerce SEO blog. Practical checklists (Merchant Center audit, seasonal SEO, D2C, market analysis). Case results are anecdotal, never quantified. Use it for *procedures*, not for evidence.
@@ -220,6 +224,7 @@ Related: [conflicts register](conflicts.md), [glossary](glossary.md), [Google up
 [^adams]: SEO for Google News, read 2026-10-28: 10 posts, Feb 2025 – Sep 2026.
 [^alderson]: Jono Alderson, read 2026-10-28: 12 posts, Jul 2025 – Oct 2026.
 [^scholz]: SEO Brief, read 2026-10-28: 4 posts, Apr – Jul 2026.
+[^useo]: USEO, read 2026-12-09: one Spanish post, translated. Studies it cites, read the same day: Siege Media's 143-site AI CTR study and Growth Memo's 9-site AI clicks analysis; Search Engine Land's 52-site analysis is behind a bot check and was not read.
 [^seocrawl]: SEOcrawl AI, read 2026-11-03: the study post and its 32-page report PDF (text extracted), and three guides (sitemaps, crawled-not-indexed, CTR).
 [^seroundtable]: Search Engine Roundtable, read 2026-10-30: one post on Gemini UTM parameters.
 [^toth]: Steve Toth, read 2026-10-29: 12 pages (research index, the cornerstone study, a method, a LinkedIn study, 8 platform guides; two guides read to their first 100,000 characters). Nothing behind the paywall.

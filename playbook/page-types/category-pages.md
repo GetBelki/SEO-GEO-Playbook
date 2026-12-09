@@ -4,10 +4,13 @@ title: Category pages
 description: What to do on a category or listing page — factual opening sentence, the searcher's exact terms in title and H1, one idea per passage, filter pages only with demand, crawlable pagination, internal links and section quality, the buyer's main uncertainty, consolidation, satisfaction per page type, listings near zero stock, body copy and a real meta description, customer vocabulary, URLs that mirror the taxonomy, links to complementary categories, footer category links and cross-sell blocks in `<aside>`, feed-generated category templates audited before spam updates, and listing speed.
 tags: [seo, geo, category-pages, ecommerce, faceted-navigation, pagination, internal-links, consolidation, secondary-keywords, soft-404, meta-description, taxonomy, gemini, spam-update, programmatic, semantic-html, performance, lcp]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-10-29T08:30:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-10-29T08:47:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T11:10:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-09T11:13:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: siege-ai-ctr
+    resource: "https://www.siegemedia.com/research/google-ai-ctr"
+    title: "Siege Media, Google AI CTR by industry and page type (updated 2026-12-03; 143 client and partner sites, Search Console generative AI report)"
   - id: chatgpt-retrieval
     resource: "https://think.resoneo.com/chatgpt-retrieval/"
     title: "Resoneo × Oncrawl, What ChatGPT pulls, shows and cites (Jul–Aug 2026; 1,249 answers, 88k results, server logs of 325k URLs)"
@@ -245,6 +248,10 @@ web.dev is the Google Chrome team's official guidance; DebugBear sells performan
 - **Prerender only the likely next click.** Speculation Rules can prefetch or prerender product pages (Chromium only); prerender runs the page's JavaScript, so use it only when the next navigation is fairly certain; viewport-based prefetching matches intent better than prefetching every link. *Official.*[^wd-prefetch]
 - **Do:** check the category template's LCP element and its priority after every theme or app change ([performance and caching](../technical/performance-and-caching.md), [product pages](product-pages.md#11-images-video-and-speed)).
 
+## 12. Category pages in AI answers
+- **Listing and category pages get clicked from AI features.** In a 143-site study, ecommerce sites drew 19.1 % of their Google web clicks from AI features, and their listing and category pages had an AI CTR of 1.90 %, almost twice their regular CTR; blog and guide pages showed the same pattern. Homepages were the exception, at less than a third of their regular CTR. *Measured, agency client sample (20 ecommerce sites), directional.*[^siege-ai-ctr]
+- **Do:** check category pages in Search Console's generative AI report ([Search Console](../measure/search-console.md#23-generative-ai-reports)) and treat them as AI landing pages, not only as ranking targets.
+
 Related: [product pages](product-pages.md), [homepage and brand](homepage-and-brand.md), [traffic drop](../situations/traffic-drop.md), [core update recovery](../situations/core-update-recovery.md), [keyword research](../channels/keyword-research.md), [internal linking](../technical/internal-linking.md).
 
 [^chatgpt-retrieval]: Resoneo × Oncrawl, read 2026-10-27: funnel 58k retrieved → 7.6k shown → 5k cited → 760 opened; ~202-character snippet from the H1; JSON-LD stripped; bot roles and cache; utm on ~95 % of displayed links; instant vs thinking search counts.
@@ -289,3 +296,4 @@ Related: [product pages](product-pages.md), [homepage and brand](homepage-and-br
 [^wd-images]: web.dev, 2023-11-01: srcset width descriptors need sizes; format order AVIF, WebP, JPEG (AVIF >50 % smaller than JPEG in some tests); Vary header for Accept negotiation; width and height against CLS.
 [^wd-resource-loading]: web.dev, 2023-11-01: the preload scanner can't see CSS background images, injected scripts, dynamic import(), client-rendered markup or CSS @import; don't render the LCP element client-side.
 [^wd-prefetch]: web.dev, 2023-11-01: Speculation Rules prefetch and prerender (Chromium only); prerender runs the page's JS, so only for likely navigations; viewport-based prefetching (Quicklink).
+[^siege-ai-ctr]: Siege Media (content and GEO agency), updated 2026-12-03: 143 client and partner sites with ≥20,000 AI impressions since 2026-05-18; Sep–Nov 2026 vs Jun–Aug; per-site medians; non-AI = web minus AI. AI share of Google web clicks 13.6 %, of impressions 17.9 %; AI CTR 1.07 % vs non-AI 1.46 %; ecommerce (20 sites): AI CTR 1.89 % vs 1.87 %, AI share of clicks 19.1 %, web clicks −12 % vs the prior three months and −27 % year on year; ecommerce listing/category pages AI CTR 1.90 % (1.91× regular), homepages 1.90 % (0.29×); GA4 conversion on 50 sites: AI-assistant referrals 1.96× Google organic (6.85 vs 4.37 key events per 100 sessions). The source calls the findings directional.

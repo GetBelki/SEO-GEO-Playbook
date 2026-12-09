@@ -58,9 +58,9 @@ Every claim carries one of seven confidence labels. Across the playbook, they br
 ```mermaid
 pie showData
     title Claims by confidence label
-    "Measured" : 439
-    "Practitioner" : 428
-    "Official" : 133
+    "Measured" : 446
+    "Practitioner" : 429
+    "Official" : 134
     "Inference" : 67
     "From the leak" : 48
     "Patent" : 39

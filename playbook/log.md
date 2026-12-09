@@ -1,5 +1,13 @@
 # Log
 
+## 2026-12-09
+
+**Update** — Human review: the 5 pages changed by the AI-click studies update stamped `verified` again (Martin Aberastegue).
+**Update** — Added Siege Media's 143-site AI CTR study and Growth Memo's 9-site AI clicks analysis (both on Search Console's new generative AI report): first benchmarks and a subtraction caveat in search-console 23, category-pages 12 (category pages in AI answers), AI exposure in traffic-drop 5, AI-assistant conversion in the conflicts register. Search Engine Land's 52-site analysis is behind a Cloudflare bot check and was not read. Changed pages lost their `verified` stamp.
+**Update** — Human review: the 3 pages changed by the USEO update stamped `verified` again (Martin Aberastegue).
+**Update** — Added USEO's post on AI clicks in Search Console (2026-12-09, Spanish, translated): search-console section 23 (how to read the AI report: a filter on the main report, Google Search only, visible links only, site vs page counting; typical AI CTR 1–4 %), ai-visibility-tracking section 5 (Google AI-feature clicks exceeded GA4 AI-assistant sessions on 38 of 40 properties, median 3.8×). Changed pages lost their `verified` stamp.
+**Lint** — 0 errors, 0 warnings; all section anchors, footnotes and sources resolve.
+
 ## 2026-12-08
 
 **Update** — Human review: reference/google-updates-timeline stamped `verified` again (Martin Aberastegue).

@@ -4,10 +4,13 @@ title: Conflicts register
 description: Every point where the sources disagree — the positions with their evidence, how to read them, and what to do meanwhile; other pages link here instead of repeating the argument.
 tags: [conflicts, sources, method, geo, seo, measurement]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-03T08:00:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-11-03T08:01:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T11:10:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-09T11:13:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: siege-ai-ctr
+    resource: "https://www.siegemedia.com/research/google-ai-ctr"
+    title: "Siege Media, Google AI CTR by industry and page type (updated 2026-12-03; 143 client and partner sites, Search Console generative AI report)"
   - id: seocrawl-ai-vs-organic
     resource: "https://seocrawl.ai/blog/ai-traffic-vs-organic-search-study"
     title: "SEOcrawl AI (David Kaufmann), AI traffic vs Google organic in 2026 (2026-10-23; 16,661 sites in Search Console, 3,949 in GA4; vendor's own users; report PDF read too)"
@@ -264,6 +267,7 @@ Where the sources disagree. Each entry gives the positions with their evidence, 
 - **About the same:** median AI-to-organic conversion ratio 1.26× across 78 GA4 properties; ecommerce 1.01×, AI ahead on 56 % of sites. *Measured, method published.*[^siege-conversion]
 - **Worse:** an SSRN paper (5585812) on 50,000+ ChatGPT-referred transactions across nearly 1,000 ecommerce sites found ChatGPT referrals converted worse and earned less per visit than every major channel except paid social, at "under 0.2% of total traffic". *Measured, relayed by Bruce Clay; read the paper before quoting.*[^bc-llm-vs-search]
 - **More data, still split:** Adobe reports AI referrals converting ~42 % better and Loamly 10.2 % vs 2.5 %, while SEOWorks found AI converting worse than organic on 23 of 63 sites. *Measured, relayed; vendor data.*[^sp-ai-boondoggle][^mlseo-dark-ai]
+- **Another "better" reading:** across 50 agency client sites, visitors referred by AI assistants converted at 1.96× the Google organic rate (median); AI Overviews and AI Mode clicks can't be separated in GA4 and sit inside organic. *Measured, agency client sample.*[^siege-ai-ctr]
 - **Do:** assume parity at best for ecommerce until your own data says otherwise; report AI conversion against organic per vertical ([AI visibility tracking](../measure/ai-visibility-tracking.md)).
 
 ## Is GEO worth the effort?
@@ -484,3 +488,4 @@ Related: [sources and confidence](sources-and-confidence.md), [glossary](glossar
 [^sp-track-ai-visibility]: SparkToro x Gumshoe.ai, 2026-05-07: 142 prompts, 7 model families, 994 runs.
 [^st-chatgpt]: Steve Toth, 2026: recorded ChatGPT app sessions (53 conversations, B2B vendor comparisons); 3–9 searches per lookup.
 [^seocrawl-ai-vs-organic]: SEOcrawl AI, 2026-10-23, blog post and 32-page report: Search Console clicks for 16,661 sites (Sep 2025 – Aug 2026 vs the year before) and GA4 AI-referred sessions for 3,949 sites (Mar 2025 – Aug 2026); sites are the vendor's own users who opted in, not a random sample; AI traffic counted only by referrer, so a floor. Google clicks −15.0 % in total, median site −20.1 %, 69 % of sites down, impressions +0.4 %; AI sessions +44.6 %, 0.36 % of all sessions, 1.25 per 100 Google organic sessions; assistant shares Mar–Aug 2026: ChatGPT 83.3 %, Gemini 6.0 %, Perplexity 4.7 %, Claude 3.7 %, Copilot 2.1 %. Ecommerce and retail (1,581 sites): median Google clicks −15 %, 70 % of sites down, 1.99 AI visits per 100 Google visits, AI referrals +54 % (76 % of sites grew), ChatGPT 90.4 % of AI referrals.
+[^siege-ai-ctr]: Siege Media (content and GEO agency), updated 2026-12-03: 143 client and partner sites with ≥20,000 AI impressions since 2026-05-18; Sep–Nov 2026 vs Jun–Aug; per-site medians; non-AI = web minus AI. AI share of Google web clicks 13.6 %, of impressions 17.9 %; AI CTR 1.07 % vs non-AI 1.46 %; ecommerce (20 sites): AI CTR 1.89 % vs 1.87 %, AI share of clicks 19.1 %, web clicks −12 % vs the prior three months and −27 % year on year; ecommerce listing/category pages AI CTR 1.90 % (1.91× regular), homepages 1.90 % (0.29×); GA4 conversion on 50 sites: AI-assistant referrals 1.96× Google organic (6.85 vs 4.37 key events per 100 sessions). The source calls the findings directional.
