@@ -4,10 +4,13 @@ title: Conflicts register
 description: Every point where the sources disagree — the positions with their evidence, how to read them, and what to do meanwhile; other pages link here instead of repeating the argument.
 tags: [conflicts, sources, method, geo, seo, measurement]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T11:10:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-09T11:13:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:39:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-10T08:41:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: oppalerts-avi
+    resource: "https://oppalerts.com/AI-Visibility-Index/"
+    title: "OppAlerts, AI Visibility Index, December 9, 2026 edition (73 API LLMs, 4 AI search interfaces and Google, 100 industries; vendor sells backlink data)"
   - id: siege-ai-ctr
     resource: "https://www.siegemedia.com/research/google-ai-ctr"
     title: "Siege Media, Google AI CTR by industry and page type (updated 2026-12-03; 143 client and partner sites, Search Console generative AI report)"
@@ -248,6 +251,7 @@ Where the sources disagree. Each entry gives the positions with their evidence, 
 | [Is the 2 MB HTML limit enforced?](#is-the-2-mb-html-limit-enforced) | Open | Keep important content and links well inside the first 2 MB |
 | [Update or merge first when pruning?](#update-or-merge-first-when-pruning) | Settled by scope | Merge true duplicates first; update the rest |
 | [How many searches does ChatGPT run per answer?](#how-many-searches-does-chatgpt-run-per-answer) | Method difference | App and API differ; check in the app you care about |
+| [Do backlinks drive AI recommendations?](#do-backlinks-drive-ai-recommendations) | Open | Earn links and mentions from pages about your market |
 | [Track answer position or presence?](#track-answer-position-or-presence) | Leaning | Presence % and share of voice first; position as a noisy extra |
 
 ## Google's guidance vs assistant findings
@@ -419,6 +423,12 @@ The figures describe different layers, not one number:
 - **Three to nine:** recorded sessions in the ChatGPT app showed 3–9 searches per lookup, often with brand names the user didn't type (Sept 2026). *Measured, vendor data, small sample.*[^st-chatgpt]
 - **Do:** a method difference — the API and the consumer app behave differently. Test in the surface your customers use, and cover the sub-questions a buyer would search, not only the head query.
 
+## Do backlinks drive AI recommendations?
+- **Yes, at the top of the list:** sites with high link authority (the vendor's PageRank score of 30+) were 8.7 % of the sites named but took 73.2 % of first places across 73 models and 4 AI search surfaces, in 99 of 100 industries; relevant linking pages scored higher in every test. *Measured, vendor data (sells link data), correlational.*[^oppalerts-avi]
+- **Mentions matter more than links:** across 75,000 brands, AI visibility correlated with YouTube mentions (~0.737) and branded web mentions (0.656–0.709) far more than with Domain Rating (0.266–0.326); backlinks were "very weak". *Measured, vendor data (sells SEO tools), Spearman.* ([third-party presence](../channels/third-party-presence.md))
+- **Reading:** different measures — position within a forced top-25 list versus visibility across many answers — and neither controls for brand size; big, old brands carry links, mentions and training-data presence together.
+- **Do:** earn links *and* mentions on pages about your exact market; benchmark authority against your category's leaders; don't buy generic links for AI visibility ([links and digital PR](../channels/links-and-digital-pr.md#9-link-authority-and-ai-recommendations)).
+
 Related: [sources and confidence](sources-and-confidence.md), [glossary](glossary.md).
 
 [^google-ai-guide]: Google generative-AI optimization guide, updated 2026-07-10.
@@ -489,3 +499,4 @@ Related: [sources and confidence](sources-and-confidence.md), [glossary](glossar
 [^st-chatgpt]: Steve Toth, 2026: recorded ChatGPT app sessions (53 conversations, B2B vendor comparisons); 3–9 searches per lookup.
 [^seocrawl-ai-vs-organic]: SEOcrawl AI, 2026-10-23, blog post and 32-page report: Search Console clicks for 16,661 sites (Sep 2025 – Aug 2026 vs the year before) and GA4 AI-referred sessions for 3,949 sites (Mar 2025 – Aug 2026); sites are the vendor's own users who opted in, not a random sample; AI traffic counted only by referrer, so a floor. Google clicks −15.0 % in total, median site −20.1 %, 69 % of sites down, impressions +0.4 %; AI sessions +44.6 %, 0.36 % of all sessions, 1.25 per 100 Google organic sessions; assistant shares Mar–Aug 2026: ChatGPT 83.3 %, Gemini 6.0 %, Perplexity 4.7 %, Claude 3.7 %, Copilot 2.1 %. Ecommerce and retail (1,581 sites): median Google clicks −15 %, 70 % of sites down, 1.99 AI visits per 100 Google visits, AI referrals +54 % (76 % of sites grew), ChatGPT 90.4 % of AI referrals.
 [^siege-ai-ctr]: Siege Media (content and GEO agency), updated 2026-12-03: 143 client and partner sites with ≥20,000 AI impressions since 2026-05-18; Sep–Nov 2026 vs Jun–Aug; per-site medians; non-AI = web minus AI. AI share of Google web clicks 13.6 %, of impressions 17.9 %; AI CTR 1.07 % vs non-AI 1.46 %; ecommerce (20 sites): AI CTR 1.89 % vs 1.87 %, AI share of clicks 19.1 %, web clicks −12 % vs the prior three months and −27 % year on year; ecommerce listing/category pages AI CTR 1.90 % (1.91× regular), homepages 1.90 % (0.29×); GA4 conversion on 50 sites: AI-assistant referrals 1.96× Google organic (6.85 vs 4.37 key events per 100 sessions). The source calls the findings directional.
+[^oppalerts-avi]: OppAlerts (sells backlink and link-prospect data), AI Visibility Index, 2026-12-09 edition, overview page read in full 2026-12-10. Method: 1,000 buying questions (10 per industry, 100 industries); 73 API models at the lowest reasoning setting with no web search, prompted for a ranked top-25 list of brand hostnames excluding review and directory sites; ChatGPT web, Gemini web, AI Mode and AI Overviews via DataForSEO (US, English, logged out; AI Overview positions = cited sources in display order); Google top-25 organic; collection 2026-11-24 to 2026-12-03; 1,776,821 positions. Authority = the vendor's own 0–100 PageRank from the Common Crawl web graph (2026-11, history from 2017-07). Results: median PR 38 at position 1 vs 20 at position 25 (Google organic 34 → 21); PR 30+ sites are 8.7 % of named sites, 67.4 % of top-3 and 73.2 % of #1 spots; sites under PR 20 or outside the graph are 84.1 % of named sites with 7.1 % of #1 spots; 99 of 100 industries; today's #1 brands had median PR 35 vs 20 for positions 11–25 in July 2017. Persona test: one hotel prompt in 3 versions ("It is a Civic.", no car, "It is a Ferrari."), 2,643 answers from 72 models: luxury hotels 25.8 % → 69.1 %, upscale 55.4 % → 1.2 %; 1.6 of 10 hotels shared (0.1 of 10 on models costing $10+ per 1M output tokens). Companion study (Oct 2026, not read here): links and mentions from topically closer pages scored higher in 21,600 of 21,600 tests. Price vs consensus: Spearman +0.64; flagship 6.9 vs budget 6.3 of 10 top sites shared with the consensus; 4.5 % of flagship models' sites at positions 21–25 not in the web graph vs up to 38 % for one budget model. Correlational; brand size is not controlled.

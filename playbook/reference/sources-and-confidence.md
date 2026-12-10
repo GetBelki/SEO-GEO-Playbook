@@ -4,10 +4,13 @@ title: Sources and confidence
 description: The research sources, what each is good for, the six-level confidence scale, how to read research, and what not to adopt.
 tags: [sources, confidence, research, method]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T12:44:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-09T12:45:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:39:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-10T08:41:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: oppalerts
+    resource: "https://oppalerts.com/AI-Visibility-Index/"
+    title: "OppAlerts, AI Visibility Index (Dec 2026 edition)"
   - id: useo
     resource: "https://useo.es/clics-ia-search-console/"
     title: "USEO, AI clicks and CTR in Search Console (2026-12-09)"
@@ -190,6 +193,7 @@ A claim relayed by a secondary source (an agency blog citing a study) says "rela
 - **Search Engine Roundtable** (Barry Schwartz).[^seroundtable] Daily news on Google and AI search; used for dated changes it reports with screenshots or named sources, labelled relayed.
 - **SEOcrawl AI** (David Kaufmann).[^seocrawl] SEO and AI-visibility tool vendor; one large study of AI vs Google organic traffic from 16,661 of its own users' sites, plus how-to guides that restate Google's help documentation (used only for the quoted Google wording). Strong on scale and by-industry medians; the sample is self-selected and AI traffic is counted by referrer only.
 - **USEO** (Juan González Villa).[^useo] Spanish SEO consultancy blog; first-hand reading of Search Console's generative AI reports and a 40-property comparison with GA4. Claims translated; own data with an undescribed sample.
+- **OppAlerts.**[^oppalerts] Link-data vendor; publishes a monthly AI Visibility Index (73 API models, 4 AI search surfaces, 100 industries) built on its own PageRank score. Large samples with a stated method, but correlational and tied to the product it sells.
 - **Not read:** MobileMoxie (reading stopped). A first ML for SEO reading cited pages that don't exist and was discarded; the source was re-read with every page fetched and every URL checked.
 - **Brodie Clark** (brodieclark.com).[^brodie] Dated sightings of Google and ChatGPT SERP tests, nearly all with screenshots, plus a few how-to articles. Best source for *when a surface changed*. No measured data; notes have no permalinks, only month anchors.
 - **Searchind** (searchind.com).[^searchind] One consultant's ecommerce SEO blog. Practical checklists (Merchant Center audit, seasonal SEO, D2C, market analysis). Case results are anecdotal, never quantified. Use it for *procedures*, not for evidence.
@@ -224,6 +228,7 @@ Related: [conflicts register](conflicts.md), [glossary](glossary.md), [Google up
 [^adams]: SEO for Google News, read 2026-10-28: 10 posts, Feb 2025 – Sep 2026.
 [^alderson]: Jono Alderson, read 2026-10-28: 12 posts, Jul 2025 – Oct 2026.
 [^scholz]: SEO Brief, read 2026-10-28: 4 posts, Apr – Jul 2026.
+[^oppalerts]: OppAlerts, read 2026-12-10: the AI Visibility Index overview page; detail pages and the companion contextual-backlinks study not read.
 [^useo]: USEO, read 2026-12-09: one Spanish post, translated. Studies it cites, read the same day: Siege Media's 143-site AI CTR study and Growth Memo's 9-site AI clicks analysis; Search Engine Land's 52-site analysis is behind a bot check and was not read.
 [^seocrawl]: SEOcrawl AI, read 2026-11-03: the study post and its 32-page report PDF (text extracted), and three guides (sitemaps, crawled-not-indexed, CTR).
 [^seroundtable]: Search Engine Roundtable, read 2026-10-30: one post on Gemini UTM parameters.
@@ -245,7 +250,7 @@ Related: [conflicts register](conflicts.md), [glossary](glossary.md), [Google up
 [^ahrefs]: Ahrefs, read 2026-10-28 by category; general-seo pages 2–21 not read; per-study samples on the pages that cite them.
 [^botpresso]: Botpresso, read 2026-10-28 via the post sitemap (65 posts); listing pages 2–3 returned page 1.
 [^siege]: Siege Media, read 2026-10-27 via its Research category and post sitemap (part of the sitemap not scanned).
-[^aleyda]: Aleyda Solis, read 2026-10-27 via search-result extracts only; every direct fetch returned 403. Several dates approximate.
+[^aleyda]: Aleyda Solis, read 2026-10-27 via search-result extracts only; every direct fetch returned 403. Several dates approximate. Exception: the SEOFOMO Agentic Findability & Experience Checklist (v6.1, 2026-12-09) was read in full in a browser on 2026-12-10.
 [^learning-sites]: LearningSEO.io and LearningAISearch.com (version 4, 2026-03-20), read 2026-10-27.
 [^thrive]: Thrive, read 2026-10-27: index pages 1–2, 13 posts fetched.
 [^ignite]: Ignite Visibility, read 2026-10-27: weekly recap page (2 Jan – 23 Oct 2026) and selected posts; client-result PDFs unreadable.

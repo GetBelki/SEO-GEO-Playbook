@@ -1,5 +1,14 @@
 # Log
 
+## 2026-12-10
+
+**Update** — Human review: the 3 pages changed by the traced conference numbers stamped `verified` again (Martin Aberastegue).
+**Update** — Traced three numbers from a practitioner's conference notes (an X post) to primary sources, read in full: OpenAI's ads page (~43 % of shopping-related ChatGPT conversations compare options) in comparison-and-guides 1; Google's AI Mode US insights (2026-05-19) and Q3 2026 CEO remarks (AI Mode queries about three times longer; multimodal shares; planning and brainstorming growth) in google-ai-features 5; a randomized hotel-recommendation experiment across 12 models (arXiv preprint; rating and price dominate, review recency +1.6 points, management replies none) in product-pages 15. The post itself is not cited; its 52 % earned-media budget figure has no source found. Changed pages lost their `verified` stamp.
+**Update** — Human review: the 10 pages changed by the SEOFOMO checklist, Bing AI preferences and OppAlerts updates stamped `verified` again (Martin Aberastegue).
+**Update** — Added OppAlerts' AI Visibility Index (2026-12-09 edition, overview read in full; link-data vendor, correlational): links-and-digital-pr 9 (link authority and topical relevance line up with AI recommendation positions) and a rule, ai-visibility-tracking 16 (one persona cue reshuffles answers; cheap models invent more sites), a new conflict "Do backlinks drive AI recommendations?" (OppAlerts vs Ahrefs) with a pointer in third-party-presence, sources-and-confidence +1. Changed pages lost their `verified` stamp.
+**Update** — Added Aleyda Solis' SEOFOMO Agentic Findability & Experience Checklist (v6.1, 2026-12-09, read in full) and, traced from it, Bing's announcement of new AI training and grounding preferences (2026-10-30, read in full): ai-crawlers-and-controls (Bing's `ai-training` and `ai-grounding` preferences replace NoArchive and NoCache from February 2027, deadline 1 March 2027; the shared `__usage_ai-training` token), shopping-surfaces 9 (agent tasks that complete once and safely), diagnostic-tests 37 (agent-readiness audit with task tests), start-here rule 54, glossary +1. Changed pages lost their `verified` stamp.
+**Lint** — 0 errors, 0 warnings; all section anchors, footnotes and sources resolve.
+
 ## 2026-12-09
 
 **Update** — Human review: reference/google-updates-timeline stamped `verified` again (Martin Aberastegue).

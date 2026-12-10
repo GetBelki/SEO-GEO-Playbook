@@ -4,8 +4,8 @@ title: Glossary
 description: Short definitions of the terms, systems and acronyms used across the playbook — Google systems from the leak and trial, AI-search surfaces, crawlers, feeds and measurement terms — each linked to the page that explains it.
 tags: [glossary, reference, terms]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T12:44:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-09T12:45:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:38:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-10T08:41:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
   - id: playbook
@@ -40,6 +40,7 @@ One-line definitions; follow the link for evidence and sources.[^playbook] Terms
 - **Google-Extended** — robots.txt token limiting Gemini training and grounding outside Search; not an AI Overviews opt-out. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md)
 - **OpenSearch description** — an XML file, declared on the home page with `<link rel="search">`, that describes a site's own search; Chrome's agent uses it to search the site. → [shopping surfaces](../how-it-works/shopping-surfaces.md#8-a-checkout-chromes-agent-can-finish)
 - **Web Bot Auth** — a request signature that proves an agent's identity, tested by Google; ChatGPT's agent sends a `Signature-Agent` header. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md#agents-in-the-browser-webmcp-and-wafs)
+- **AI grounding preference (Bing)** — a page-level setting (`ai-grounding:disallow` or `disallowextended`) that keeps a page out of Bing and Copilot AI answers, honoured from February 2027; it replaces NoArchive and NoCache. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md#bing-and-copilot)
 - **llms.txt** — a proposed file summarising a site for LLMs; no engine is shown to use it, Google Search ignores it. → [sources and confidence](sources-and-confidence.md)
 - **IndexNow** — a protocol that pushes changed URLs to Bing and other participating engines. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md)
 - **nosnippet / data-nosnippet / max-snippet** — Google controls that also limit how content appears in AI features. → [AI crawlers and controls](../technical/ai-crawlers-and-controls.md)

@@ -4,10 +4,13 @@ title: Comparison pages and guides
 description: What to do on "X vs Y" pages, buying guides and product documentation — verdict first, comparison table and "best for", HTML not PDF, decision-stage over how-to, one topic in depth, no length targets, true dates and real refreshes, consolidation into one guide with anchors, link assets, FAQ content after FAQ rich results were dropped, self-contained answer-first passages, the first ~500 words, original statistics pages with sourced numbers and quotes, no "according to X" rankings of your own products, headlines and summaries for editorial guides, and the strip-the-logo test.
 tags: [seo, geo, content, comparison, buying-guides, documentation, faq, links, ecommerce, freshness, content-length, passages, statistics, ai-assistants, pdf, headlines, discover, distinctiveness]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-10-29T11:50:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-10-29T11:56:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:43:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-10T09:04:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: oai-holiday
+    resource: "https://openai.com/ads/holiday/"
+    title: "OpenAI, Reach holiday shoppers in ChatGPT (ads page, read 2026-12-10; OpenAI internal data)"
   - id: rs-intent
     resource: "https://think.resoneo.com/search-intent/"
     title: "Resoneo, How Google matches pages to search intent (Oct 2026; internal schemas, a 2011 patent, SERP captures for 8 queries in the US and France)"
@@ -162,6 +165,7 @@ For anyone planning or writing "X vs Y" pages, "best X for Y" pages, buying guid
 - For ~1,000 bottom-funnel prompts, comparison pages were the most-cited page type, ahead of listicles; product pages and homepages were cited at single-digit rates.[^siege-bofu]
 - Across 116 B2B sites, the number of "X vs Y" pages correlated with AI sessions at Spearman 0.65, about double the next content type; content explained only ~28 % of the variance between sites.[^siege-versus]
 - Discovery and evaluation pages take about 57.0 % of citations but 8.9 % of AI traffic.[^aleyda-traffic] Judge these pages by citations and onward clicks, not their own sessions. Tracking: [AI visibility tracking](../measure/ai-visibility-tracking.md).
+- **Comparing is a large share of shopping in ChatGPT.** About 43 % of shopping-related ChatGPT conversations involved comparing and evaluating options (21 Sep – 18 Oct 2026), and retail and ecommerce conversations ran at more than 1.7 billion prompts a week. *Official, OpenAI internal data on an ad-sales page; no method beyond dates.*[^oai-holiday]
 
 ## 2. Verdict, table, best for, onward links
 - "Best X" pages with sessions over 150 s consistently used comparison tables, and most visits saw one page only.[^siege-best-x] Give onward paths.
@@ -269,3 +273,4 @@ Related: [product pages](product-pages.md), [homepage and brand](homepage-and-br
 [^rs-intent]: Resoneo, Oct 2026 (captures dated 2026-10-28): Intent Brain with 20 broad intents per query, language and country; Orbit with 86 page categories scored 0–100; 5 snippet-date age tiers (1, 3, 30, 90, 365 days); commerce split into merchant product page, review, comparison, buying guide, top N; LISTICLE label measured, not filtered; AUTHENTICITY counted since 2023-07-03, UGC_DISCUSSION since 2023-08-29; "mercury" 82 % fintech on google.com vs "mercure" 50 % planet on google.fr. Internal schemas plus patent US8346815B2; 8-query sample.
 [^st-chatgpt-dr]: Steve Toth, undated guide: 19 ChatGPT Deep Research conversations on B2B SaaS questions; 80–94 searches per full run, 90.6 % of them `site:` lookups; quick-run citations reference line ranges (e.g. L569-L577); only the first ~100k characters of the guide were read.
 [^st-gemini]: Steve Toth, undated guide: 47 Gemini conversations (32 signed in, 15 signed out); 383 of 389 citation spans with a `#:~:text=` fragment; outbound links tagged `utm_source=gemini`; 3.6 Flash signed in, 3.5 Flash-Lite signed out; `ProductComparisonTable` seen signed out only; tables lifted from source pages for 5 citations signed in, 12 signed out.
+[^oai-holiday]: OpenAI ChatGPT Ads holiday page, read 2026-12-10 (an ad-sales page): retail and ecommerce conversations >1.7 billion prompts per week (internal data, 1–30 Sep 2026); ~43 % of shopping-related conversations involved comparing and evaluating options (internal data, 21 Sep – 18 Oct 2026); US product-search activity +52 % in the 2025 holiday season and +94 % on Black Friday 2025 vs matched weekdays. No method beyond the date ranges.

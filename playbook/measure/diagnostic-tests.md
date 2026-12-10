@@ -1,13 +1,16 @@
 ---
 type: Playbook
 title: Diagnostic tests
-description: Repeatable checks, with a symptom-to-test table — exact-term gap, satisfaction per page type, loss by directory, fetching a page as an AI assistant does, feed attribute coverage, country controls, prompt tracking, AI-bot logs, raw vs rendered internal links, daily index status per URL, passage tests with open rerankers, order-swapped LLM comparisons, ChatGPT site: fan-outs, Gemini's indexed view of a page, brand-canon accuracy, AI-invented URLs, Google-selected canonicals, anomaly detection without LLMs, support-type queries, GA4 triage, UTM and consent checks, friction causes, form abandonment, A/B guardrails, test vs control, AI shopping agents and CrUX field vs lab.
+description: Repeatable checks, with a symptom-to-test table — exact-term gap, satisfaction per page type, loss by directory, fetching a page as an AI assistant does, feed attribute coverage, country controls, prompt tracking, AI-bot logs, raw vs rendered internal links, daily index status per URL, passage tests with open rerankers, order-swapped LLM comparisons, ChatGPT site: fan-outs, Gemini's indexed view of a page, brand-canon accuracy, AI-invented URLs, Google-selected canonicals, anomaly detection without LLMs, support-type queries, GA4 triage, UTM and consent checks, friction causes, form abandonment, A/B guardrails, test vs control, AI shopping agents, CrUX field vs lab and an agent-readiness audit with task tests.
 tags: [seo, geo, method, search-console, ga4, feeds, testing, internal-links, indexing, passages, canonicals, anomaly-detection]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-10-29T11:50:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-10-29T11:56:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:38:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-10T08:41:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: seofomo-agentic
+    resource: "https://checklists.seofomo.co/agentic/"
+    title: "Aleyda Solis (Orainti, SEOFOMO), Agentic Findability & Experience Checklist v6.1 (2026-12-09; 58 checks with sources, read in full in a browser)"
   - id: aleyda-prompts
     resource: "https://www.aleydasolis.com/en/ai-search/ai-search-prompt-library/"
     title: "Aleyda Solis, AI search prompt library (2026; search extracts)"
@@ -255,6 +258,7 @@ Each test turns a claim from the principles pages ([Google ranking](../how-it-wo
 | Conversion rate or tests may include AI shopping agents | [34](#34-separate-ai-shopping-agents-from-humans) |
 | Lab speed scores and Core Web Vitals field data disagree | [35](#35-field-crux-vs-lab-measurement) |
 | What do people ask AI Mode about us after the first answer? | [36](#36-rebuild-ai-mode-conversations-from-pronoun-queries), [9](#9-prompt-tracking-per-engine) |
+| Can AI agents find, choose and buy on the site? | [37](#37-agent-readiness-audit-with-task-tests), [34](#34-separate-ai-shopping-agents-from-humans) |
 
 ## 1. Exact-term gap on lost queries
 **Claim tested:** terms missing from title, H1 or slug cost rankings.[^qus]
@@ -554,6 +558,15 @@ Aleyda Solis' 12-step checklist works as the outline: steps 1–2 measure presen
 
 **Reading:** one client was cited in 5 of 6 runs but named in none ([AI-visibility tracking](ai-visibility-tracking.md#20-retrieved-cited-and-named-are-different-counts)). Search Console hides rare queries, so counts are floors.
 
+## 37. Agent-readiness audit with task tests
+**Claim tested:** AI search and agents can find, cite, correctly select and use the site. The SEOFOMO checklist is the outline: 58 checks in nine layers (access, content, entity, selection, browser experience, completion, machine interfaces, measurement, governance), 21 marked foundational, 6 conditional on integrations you actually run, each with how to check it, a pass criterion and dated sources; it comes as a free workbook and a Claude skill.[^seofomo-agentic]
+1. **Pick the scenario** (ecommerce) so only applicable checks show; skip conditional ones (feeds to a platform, agentic checkout, UCP, MCP, WebMCP, assistant apps) unless you run them. *Practitioner.*[^seofomo-agentic]
+2. **Work the foundational checks first:** access through CDN and WAF, AI answer controls set deliberately ([AI crawlers and controls](../technical/ai-crawlers-and-controls.md)), facts retrievable without JavaScript, selection details (constraints, total price, market-correct terms), consistent page, markup and feed, operable controls, and safe completion ([shopping surfaces](../how-it-works/shopping-surfaces.md#9-agent-tasks-that-complete-once-and-safely)). *Practitioner.*[^seofomo-agentic]
+3. **Run task tests with real agents** on your own test accounts, end to end, and classify each failure by type rather than guessing a cause; never bypass logins, consent or CAPTCHAs. *Practitioner.*[^seofomo-agentic]
+4. **Mark anything you couldn't observe as not assessed,** not passed; retest after releases, because a new pop-up or a script refactor can break agent journeys. *Practitioner.*[^seofomo-agentic]
+
+**Reading:** the result is a list of failures by layer, not a score; Lighthouse's Agentic Browsing category is an experimental pass ratio of fixed audits and doesn't observe task success. Several "required for AI" claims (llms.txt, special schema, chunking, MCP or WebMCP) are classed as myths or experiments in the checklist's claims table, in line with [sources and confidence](../reference/sources-and-confidence.md).
+
 Related: [Search Console](search-console.md), [analytics](analytics.md), [AI-visibility tracking](ai-visibility-tracking.md), [rank tracking](rank-tracking.md), [sources and confidence](../reference/sources-and-confidence.md), [traffic drop](../situations/traffic-drop.md), [core-update recovery](../situations/core-update-recovery.md).
 
 [^qus]: Resoneo, QUS, 2025-07-22: per-term scoring, title weight.
@@ -623,3 +636,4 @@ Related: [Search Console](search-console.md), [analytics](analytics.md), [AI-vis
 [^dbb-speed-stats]: DebugBear, 2025-01-20, updated 2025-12-13: CrUX US and UK p75 values; period not stated.
 [^dbb-inp-global]: DebugBear, 2025-06-09, updated 2025-10-27: CrUX BigQuery and HTTP Archive; good INP 57 % (Mar 2022) → 76 % (2025); device quality as main driver is the author's interpretation.
 [^st-pronoun-queries]: Steve Toth, 2026-10-06: method plus one property's GSC export (2,226 rows → 2,158 candidates → 1,745 without brand → 454 follow-up keywords) and client examples; relays John Mueller via Search Engine Roundtable that AI Mode follow-ups appear as pronoun queries.
+[^seofomo-agentic]: Aleyda Solis (Orainti, SEOFOMO), Agentic Findability & Experience Checklist v6.1, updated 2026-12-09, read in full in a browser 2026-12-10: 58 checks in 9 layers (21 P0, 6 conditional), 32 task tests, failure types, a common-claims table, scenarios by site type; each check carries a requirement basis (platform requirement 5, platform guidance 18, web standard 5, protocol spec if implemented 7, the rest practitioner practice, security practice or experimental) and dated source IDs. Free Excel workbook and Claude skill. It states it is a reference, not a score, and guarantees no visibility.

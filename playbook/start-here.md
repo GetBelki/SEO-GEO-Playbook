@@ -4,8 +4,8 @@ title: Start here
 description: The playbook on one page — 52 rules for SEO, AI-search visibility and measurement, each with its confidence level and a link to the evidence, plus where to go next by task.
 tags: [start-here, rules, seo, geo, measurement, ecommerce]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-09T12:44:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-09T12:45:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:38:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-10T08:41:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
   - id: playbook
@@ -90,6 +90,7 @@ The playbook on one page, for an ecommerce site in any market. Each rule ends wi
 ## Crawlers
 21. **Decide AI crawler access per role:** allow search bots and user fetchers; training bots are a business decision. Check robots.txt daily against a written policy. *Official.* → [AI crawlers and controls](technical/ai-crawlers-and-controls.md)
 22. **Make pages reliable for AI bots** — timeouts gate citations; watch AI-bot status codes in server logs. *Measured, correlational.* → [test](measure/diagnostic-tests.md#12-ai-bot-reliability-in-server-logs)
+54. **Replace NoArchive and NoCache before 1 March 2027 if they restrict Bing's AI use:** publish the new page-level training and grounding preferences and record the temporary one in Bing Webmaster Tools. *Official.* → [AI crawlers and controls](technical/ai-crawlers-and-controls.md#bing-and-copilot)
 
 ## Measurement
 23. **Before any comparison, list the measurement breaks between the two periods** — num=100, tracking bugs, untagged AI traffic, updates. *Measured.* → [Search Console](measure/search-console.md), [timeline](reference/google-updates-timeline.md)

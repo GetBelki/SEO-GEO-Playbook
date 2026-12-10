@@ -1,13 +1,16 @@
 ---
 type: Playbook
 title: Product pages
-description: What to do on a product page — factual opening sentence, price, specs and stock as server-rendered text in one main container (never in CSS pseudo-content), model codes as visible text, descriptive titles and URLs, variant URLs and markup, the same facts as the feed, "will it fit?" and use-case copy tested with task-style prompts, reviews and Q&A, own images for Lens and indexing, the page as ad landing page, "confirm and go" for AI visitors, out-of-stock and discontinued products, image and video speed, and checkout and form friction.
+description: What to do on a product page — factual opening sentence, price, specs and stock as server-rendered text in one main container (never in CSS pseudo-content), model codes as visible text, descriptive titles and URLs, variant URLs and markup, the same facts as the feed, "will it fit?" and use-case copy tested with task-style prompts, reviews and Q&A, own images for Lens and indexing, the page as ad landing page, "confirm and go" for AI visitors, out-of-stock and discontinued products, image and video speed, and checkout and form friction, and which review signals move AI recommendations.
 tags: [seo, geo, product-pages, ecommerce, structured-data, variants, feeds, lens, google-ads, out-of-stock, soft-404, html-extraction, reviews, indexing, rendering, css, performance, lcp, checkout]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-12T11:55:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-11-17T10:25:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:43:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-10T09:04:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: hotel-conjoint
+    resource: "https://arxiv.org/abs/2606.16344"
+    title: "Baig, Gillani, Ali, Whose hotel does the AI recommend? A conjoint audit of reputation signals (arXiv preprint, Jun 2026; 12 models)"
   - id: rs-images
     resource: "https://think.resoneo.com/google-images/"
     title: "Resoneo, What Google sees in an image (Nov 2026; 67,499 Gemini-labelled images, Cloud Vision tests, 2024 leak)"
@@ -307,6 +310,14 @@ From Steve Toth, who sells a paid AI-search membership. His test conversations w
   - Serve a full-size original and keep its metadata.
   - Place the image next to the text it illustrates, with consistent alt text and caption.
 
+## 15. Which review signals move AI recommendations
+A randomized experiment, not a correlation: 12 models each picked one of five hotel cards whose rating, review count, most-recent review date, management replies, chain, price, eco-label and list position were varied independently, across personas and nine prompt wordings. Hotels, not products; a preprint. *Measured, controlled experiment.*[^hotel-conjoint]
+- **Rating and price dominate:** a top rating raised the chance of being recommended by 31.6 points and a high price lowered it by 30.0. Review volume (2,100 vs 45 reviews) added 8.3 points.
+- **Recency barely moves it:** a most-recent review from 3 days ago instead of 11 months ago added 1.6 points. A "latest review under six months" rule, repeated at conferences, has little support here.
+- **Management replies did nothing** (+0.1 points), and the first slot in a list was worth about as much as a $12 price cut, more in some models.
+- **The models' stated reasons don't match what moved them:** they acted on review volume and list position without naming them, and named brand though it barely mattered.
+- **Do:** spend review effort on rating quality and volume, and show the rating and review count as text next to the price ([section 4](#4-answer-will-it-fit) on what reviews should say); don't treat review freshness or reply rates as AI levers. Check the order in which your own comparison tables list products. *Inference from one experiment.*
+
 Related: [category pages](category-pages.md), [comparison pages and guides](comparison-and-guides.md), [shopping surfaces](../how-it-works/shopping-surfaces.md), [satisfaction per page type](../measure/diagnostic-tests.md#2-satisfaction-per-page-type), [titles and snippets](../technical/titles-and-snippets.md).
 
 [^chatgpt-retrieval]: Resoneo × Oncrawl, read 2026-10-27: funnel 58k retrieved → 7.6k shown → 5k cited → 760 opened; ~202-character snippet from the H1; JSON-LD stripped; bot roles and cache; utm on ~95 % of displayed links; instant vs thinking search counts.
@@ -363,3 +374,4 @@ Related: [category pages](category-pages.md), [comparison pages and guides](comp
 [^st-gemini]: Steve Toth, undated guide: 47 Gemini conversations (32 signed in, 15 signed out); 383 of 389 citation spans with a `#:~:text=` fragment; outbound links tagged `utm_source=gemini`; 3.6 Flash signed in, 3.5 Flash-Lite signed out; `ProductComparisonTable` seen signed out only; tables lifted from source pages for 5 citations signed in, 12 signed out.
 [^st-pronoun-queries]: Steve Toth, 2026-10-06: method plus one property's GSC export (2,226 rows → 2,158 candidates → 1,745 without brand → 454 follow-up keywords) and client examples; relays John Mueller via Search Engine Roundtable that AI Mode follow-ups appear as pronoun queries.
 [^rs-images]: Resoneo, Nov 2026: 67,499 Gemini-labelled images (up to 100 labels each), Cloud Vision tests, 2024 leak: labels are Knowledge Graph entities, dimensions and values reusing Shopping filter names; clothing length labelled in 90 % of cases, furniture style in under 1 %; images filtered before ranking (86 flags at indexing); aesthetic and technical scores, page relevance and click signals including a "click magnet" flag; copies grouped, so reused stock photos compete for one spot; some CDNs strip C2PA and IPTC metadata.
+[^hotel-conjoint]: Baig, Gillani and Ali, arXiv 2606.16344 (v1 2026-06-15, HTML dated 2026-08-24), abstract and results read 2026-12-10; preprint, not peer reviewed. Pre-specified randomized conjoint: 12 open-weight and proprietary models choose one of five synthetic hotel cards with independently randomized rating, review volume (2,100 vs 45), most-recent review (3 days vs 11 months), management response, chain affiliation, price, eco-certification and list position; personas, 9 prompt paraphrases, temperatures 0.7 and 0.0. Effects on P(recommended): top rating +31.6 pp, high price −30.0 pp, eco-certification +11.6 pp, review volume +8.3 pp, recent review +1.6 pp (CI 0.9–2.2), chain −1.8 pp, management response +0.1 pp (≈0); first list position worth about $12 per night. Stated reasons track revealed weights at Spearman +0.59 to +0.85.

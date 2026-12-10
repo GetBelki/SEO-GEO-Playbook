@@ -4,8 +4,8 @@ title: Third-party presence
 description: Why most AI citations come from third parties — known sources, authorities and testing organisations, affiliate and review sites, marketplaces, Reddit (which differs by engine), forums and YouTube — what drives brand mentions, Knowledge Graph corroboration, and what to do: audit cited domains, keep facts identical across domains, publish verifiable proof points, earn need-to-brand statements and mentions with proprietary data, keep an active review-platform profile.
 tags: [geo, citations, third-party, reviews, review-platforms, affiliates, marketplaces, reddit, forums, youtube, digital-pr, links, brand-mentions, knowledge-graph, model-changes]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-10-29T11:50:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-10-29T11:56:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:39:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-10T08:41:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
   - id: chatgpt-53
@@ -128,6 +128,8 @@ Why AI answers mostly cite sites other than yours, which third parties carry wei
 - **Most citations are third-party.** For ecommerce, owned sites made up 30.4 % of AI citations and external sources 69.6 % (earned 42.0 %).[^aleyda-citations] For about 1,000 bottom-funnel prompts (pricing, "vs", "best X for Y"), third parties held "80-95% of AI citations"; comparison pages were the most-cited URL type, then listicles, while product pages and homepages were cited at single-digit rates. Reddit appeared in ~62 % of responses, YouTube in ~25 %. *Measured, vendor data, ecommerce not broken out.*[^siege-bofu] (Jan–Feb 2026 data; ChatGPT has since cut Reddit citations sharply — [section 12](#12-reddit-differs-by-engine).) Stale or conflicting third-party listings undercut your own claims.
 - **Affiliate and review sites carry weight.** 52.5 % of the 40 most-cited domains for bottom-funnel prompts were affiliate or sponsorship sites. *Measured; the claim that cutting affiliate spend erodes visibility is inference.*[^siege-leader] Before dropping roundup or affiliate listings, check whether they are cited for your category prompts.
 - **Brand and third-party signals correlate with AI visibility.** Across 75,000 brands with DR > 40, AI visibility correlated most with YouTube mentions (~0.737) and branded web mentions (AI Overviews 0.656, AI Mode 0.709, ChatGPT 0.664), then branded search volume (0.352–0.466); Domain Rating correlated at 0.266–0.326 and backlinks only "very weak". *Measured, vendor data, Spearman; skews to big brands, and the factors aren't independent.*[^ah-brand-corr] A branded-anchor correlation of 0.6 is relayed by Growth Memo; it isn't among the figures read from the original study. *Relayed.*[^gm-2027]
+
+  > **Conflict:** link authority tops AI recommendation lists (OppAlerts) vs mentions far ahead of Domain Rating and backlinks (Ahrefs) — [details](../reference/conflicts.md#do-backlinks-drive-ai-recommendations)
 - **Adding schema did not raise AI citations.** 1,885 pages that added JSON-LD (Aug 2025 – Mar 2026) were compared with ~4,000 matched controls, 30 days before and after (difference-in-differences): AI Overview citations −4.6 % (significant, but the pre-trends were already declining), AI Mode +2.4 % and ChatGPT +2.2 % (indistinguishable from zero). Cited pages were ~3× more likely to carry JSON-LD — a correlation only. *Measured, vendor data.*[^ah-schema] Keep schema for rich results. Until 2026-10-28 this page cited a Thrive-relayed schema correlation of "−0.04 to +0.04 (Ahrefs)"; Ahrefs never published it — its 0.04 Spearman is word count vs AI Overview citation.
 - **Relevance over authority.** Thrive relays semantic relevance as the strongest citation driver and domain authority correlating at −0.10 to −0.21 (SearchAtlas, 104,855 citations). *Relayed.*[^thrive-sources]
 
