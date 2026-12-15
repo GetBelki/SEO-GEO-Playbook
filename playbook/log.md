@@ -2,6 +2,8 @@
 
 ## 2026-12-15
 
+**Update** — Human review: the 3 pages changed by the ghost-citation study stamped `verified` again (Martin Aberastegue).
+**Update** — AI SEO Tracker's "ghost citation" study (X article, vendor data, method not published): 70.9 % of cited brands not named in the answer, per-engine rates, brand in `<title>` and page type vs domain rating; added to ai-visibility-tracking 20, product-pages 6 and comparison-and-guides 8, all labelled vendor data with the caveats (SaaS-heavy queries, title and page type confounded). No rule added. Changed pages lost their `verified` stamp.
 **Update** — Human review: the 2 pages changed by the Lovesac earnings case stamped `verified` again (Martin Aberastegue).
 **Update** — Lovesac's Q3 fiscal 2027 earnings (press release read; call quotes via Search Engine Journal and AIM Media House): executives said AI assistants told shoppers to wait for historical 40 % off events, and a site revision "to optimize for AI search" hurt conversion; added to seasonal-peaks 7 (with an inference-labelled check) and product-pages 6. A practitioner's X post on the same call adds no facts and is not cited. Changed pages lost their `verified` stamp.
 **Update** — Human review: the 8 pages changed by the dark-traffic and Black Friday AI search studies stamped `verified` again (Martin Aberastegue).
