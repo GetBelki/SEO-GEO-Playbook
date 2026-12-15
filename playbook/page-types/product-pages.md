@@ -4,10 +4,16 @@ title: Product pages
 description: What to do on a product page — factual opening sentence, price, specs and stock as server-rendered text in one main container (never in CSS pseudo-content), model codes as visible text, descriptive titles and URLs, variant URLs and markup, the same facts as the feed, "will it fit?" and use-case copy tested with task-style prompts, reviews and Q&A, own images for Lens and indexing, the page as ad landing page, "confirm and go" for AI visitors, out-of-stock and discontinued products, image and video speed, and checkout and form friction, and which review signals move AI recommendations.
 tags: [seo, geo, product-pages, ecommerce, structured-data, variants, feeds, lens, google-ads, out-of-stock, soft-404, html-extraction, reviews, indexing, rendering, css, performance, lcp, checkout]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:43:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-10T09:04:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-15T08:56:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-15T08:57:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: sej-lovesac
+    resource: "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/"
+    title: "Search Engine Journal, AI assistants told shoppers to wait for a sale, Lovesac says (2026-12-15)"
+  - id: aim-lovesac
+    resource: "https://aimmediahouse.com/retail/ai-assistants-told-lovesac-shoppers-to-wait-for-discounts-and-sales-fell-125"
+    title: "AIM Media House (Deployed), AI assistants told Lovesac shoppers to wait for discounts (2026-12-11)"
   - id: hotel-conjoint
     resource: "https://arxiv.org/abs/2606.16344"
     title: "Baig, Gillani, Ali, Whose hotel does the AI recommend? A conjoint audit of reputation signals (arXiv preprint, Jun 2026; 12 models)"
@@ -255,6 +261,7 @@ For anyone writing, templating or auditing a single product page (PDP) that has 
 - Product pages are cited at single-digit rates for bottom-funnel prompts,[^siege-bofu] and only 1.2 % of cited product URLs appear in all three of ChatGPT, Perplexity and AI Overviews.[^gm-consensus] But shoppers click product and category pages after guides resolve their doubt.[^aleyda-ecom] Measure them by clicks and conversions, not citations.
 - AI Mode visitors stay 2.5–4 min (vs ~5) and see ~3–4 pages (vs ~6).[^ipr-aimode-referrals] They come to confirm: price, spec and stock above the fold.
 - Label buttons, variant pickers and add-to-cart in the accessibility tree — that is what an agent operates. *Practitioner.*[^mh-lighthouse]
+- **Don't trade selling content for "AI optimisation".** The same retailer said its site was "significantly revised to amplify lifestyle and optimize for AI search" in one quarter, which drew attention away from product features and brand storytelling; online conversion and order value both fell by double digits and the company is reverting to product-led messaging. *Company statement on an earnings call, relayed; one case, no evidence shown of what the assistants said.*[^sej-lovesac][^aim-lovesac] **Do:** keep product features, benefits and value on the page for people; test site-wide content changes on part of the range and watch conversion and order value before rolling out.
 
 ## 7. Out of stock and discontinued
 - **Stockouts drift into Soft 404.** Out-of-stock product pages get flagged Soft 404 even when they show related products. The same practitioner source recommends 410 for discontinued products and a conditional noindex for temporary stockouts. *Practitioner, vendor.*[^bp-soft404]
@@ -375,3 +382,5 @@ Related: [category pages](category-pages.md), [comparison pages and guides](comp
 [^st-pronoun-queries]: Steve Toth, 2026-10-06: method plus one property's GSC export (2,226 rows → 2,158 candidates → 1,745 without brand → 454 follow-up keywords) and client examples; relays John Mueller via Search Engine Roundtable that AI Mode follow-ups appear as pronoun queries.
 [^rs-images]: Resoneo, Nov 2026: 67,499 Gemini-labelled images (up to 100 labels each), Cloud Vision tests, 2024 leak: labels are Knowledge Graph entities, dimensions and values reusing Shopping filter names; clothing length labelled in 90 % of cases, furniture style in under 1 %; images filtered before ranking (86 flags at indexing); aesthetic and technical scores, page relevance and click signals including a "click magnet" flag; copies grouped, so reused stock photos compete for one spot; some CDNs strip C2PA and IPTC metadata.
 [^hotel-conjoint]: Baig, Gillani and Ali, arXiv 2606.16344 (v1 2026-06-15, HTML dated 2026-08-24), abstract and results read 2026-12-10; preprint, not peer reviewed. Pre-specified randomized conjoint: 12 open-weight and proprietary models choose one of five synthetic hotel cards with independently randomized rating, review volume (2,100 vs 45), most-recent review (3 days vs 11 months), management response, chain affiliation, price, eco-certification and list position; personas, 9 prompt paraphrases, temperatures 0.7 and 0.0. Effects on P(recommended): top rating +31.6 pp, high price −30.0 pp, eco-certification +11.6 pp, review volume +8.3 pp, recent review +1.6 pp (CI 0.9–2.2), chain −1.8 pp, management response +0.1 pp (≈0); first list position worth about $12 per night. Stated reasons track revealed weights at Spearman +0.59 to +0.85.
+[^sej-lovesac]: Search Engine Journal, 2026-12-15, read in full: quotes from Lovesac's Q3 fiscal 2027 earnings call (2026-12-10). The company did not name the assistants or say how it knew what they told shoppers; the quarter ended 1 Nov 2026, before Black Friday. Quotes: assistants "advised shoppers to wait for our historical 40% off events"; site content "significantly revised to amplify lifestyle and optimize for AI search"; online conversion and order value both fell by double digits.
+[^aim-lovesac]: AIM Media House (Deployed), 2026-12-11, read in full: average order value about 75 % of the decline (CEO prepared remarks); AI raised only in prepared remarks, no analyst asked; price cuts and fewer sitewide promotions from September, reverted end of October.

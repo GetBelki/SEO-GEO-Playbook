@@ -1,5 +1,13 @@
 # Log
 
+## 2026-12-15
+
+**Update** — Human review: the 2 pages changed by the Lovesac earnings case stamped `verified` again (Martin Aberastegue).
+**Update** — Lovesac's Q3 fiscal 2027 earnings (press release read; call quotes via Search Engine Journal and AIM Media House): executives said AI assistants told shoppers to wait for historical 40 % off events, and a site revision "to optimize for AI search" hurt conversion; added to seasonal-peaks 7 (with an inference-labelled check) and product-pages 6. A practitioner's X post on the same call adds no facts and is not cited. Changed pages lost their `verified` stamp.
+**Update** — Human review: the 8 pages changed by the dark-traffic and Black Friday AI search studies stamped `verified` again (Martin Aberastegue).
+**Update** — Prosperity Media's Black Friday 2026 AI search study (Australia, four engines, 30,862 answers; 86-page white paper read in full): seasonal-peaks 7 (answers settle by mid-November, established year-less URLs and category pages win, offer as text) plus a rule; ai-assistants 2 (JavaScript-dependent pages cited far less on every engine; speed no link beyond reliability), 6 (share of citations from Google's top 10 per engine), 8 (seasonal counterpoint); ai-crawlers-and-controls (llms.txt and Markdown, robots.txt blocks observed in answers, Google-Extended and Gemini, CDN rules blocking AI user agents); third-party-presence 2; feeds-and-merchant-center 5; ai-visibility-tracking 16; conflicts: new entry "Do fresh pages win AI citations?" (Leaning) and a data point on backlinks. Changed pages lost their `verified` stamp.
+**Update** — SparkToro and Really Good Data's Dark Traffic Study 2026 (read in full): GA4 missed the source of 21.3 % of sessions across 22 platforms; Claude credited 0 of 63, Perplexity 57 of 62, ChatGPT 78 of 87; added to analytics 7. Changed pages lost their `verified` stamp.
+
 ## 2026-12-10
 
 **Update** — Human review: the 3 pages changed by the traced conference numbers stamped `verified` again (Martin Aberastegue).

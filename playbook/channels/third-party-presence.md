@@ -4,10 +4,13 @@ title: Third-party presence
 description: Why most AI citations come from third parties — known sources, authorities and testing organisations, affiliate and review sites, marketplaces, Reddit (which differs by engine), forums and YouTube — what drives brand mentions, Knowledge Graph corroboration, and what to do: audit cited domains, keep facts identical across domains, publish verifiable proof points, earn need-to-brand statements and mentions with proprietary data, keep an active review-platform profile.
 tags: [geo, citations, third-party, reviews, review-platforms, affiliates, marketplaces, reddit, forums, youtube, digital-pr, links, brand-mentions, knowledge-graph, model-changes]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-10T08:39:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-10T08:41:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-15T08:52:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-15T08:54:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: pm-bf26
+    resource: "https://prosperitymedia.com.au/black-friday-ai-search-study-2026/"
+    title: "Prosperity Media, Black Friday 2026 in AI Search (Australia; 86-page white paper, Dec 2026, and summary post 2026-12-13)"
   - id: chatgpt-53
     resource: "https://think.resoneo.com/chatgpt/5.3-5.4/"
     title: "Resoneo, ChatGPT Search on GPT-5.3/5.4 (Mar–Apr 2026; 27k answers to 400 prompts)"
@@ -126,6 +129,7 @@ Why AI answers mostly cite sites other than yours, which third parties carry wei
 
 ## 2. Most citations are third-party
 - **Most citations are third-party.** For ecommerce, owned sites made up 30.4 % of AI citations and external sources 69.6 % (earned 42.0 %).[^aleyda-citations] For about 1,000 bottom-funnel prompts (pricing, "vs", "best X for Y"), third parties held "80-95% of AI citations"; comparison pages were the most-cited URL type, then listicles, while product pages and homepages were cited at single-digit rates. Reddit appeared in ~62 % of responses, YouTube in ~25 %. *Measured, vendor data, ecommerce not broken out.*[^siege-bofu] (Jan–Feb 2026 data; ChatGPT has since cut Reddit citations sharply — [section 12](#12-reddit-differs-by-engine).) Stale or conflicting third-party listings undercut your own claims.
+- **Named without being cited.** In Black Friday answers, 75.2 % of retailer mentions came in answers that did not cite the retailer's own site; when an answer cited a review or news site, the retailer it named had its own page cited 11 % of the time. One deal site was among the ten most-cited third-party sources in nine of ten question groups, and one tech publisher took 6.2 % of all citations. YouTube took 0.09 % of citations and Reddit 0.4 %. *Measured, one agency study, Australia, associations only.*[^pm-bf26]
 - **Affiliate and review sites carry weight.** 52.5 % of the 40 most-cited domains for bottom-funnel prompts were affiliate or sponsorship sites. *Measured; the claim that cutting affiliate spend erodes visibility is inference.*[^siege-leader] Before dropping roundup or affiliate listings, check whether they are cited for your category prompts.
 - **Brand and third-party signals correlate with AI visibility.** Across 75,000 brands with DR > 40, AI visibility correlated most with YouTube mentions (~0.737) and branded web mentions (AI Overviews 0.656, AI Mode 0.709, ChatGPT 0.664), then branded search volume (0.352–0.466); Domain Rating correlated at 0.266–0.326 and backlinks only "very weak". *Measured, vendor data, Spearman; skews to big brands, and the factors aren't independent.*[^ah-brand-corr] A branded-anchor correlation of 0.6 is relayed by Growth Memo; it isn't among the figures read from the original study. *Relayed.*[^gm-2027]
 
@@ -247,3 +251,4 @@ Related: [AI assistants](../how-it-works/ai-assistants.md), [links and digital P
 [^sp-affinity-vs-traffic]: Fractl (a digital PR agency) on the SparkToro blog, 2026-06-17: SparkToro affinity data, 8 industries, aggregate, sample undisclosed; relays Muck Rack 2025 and Stacker.
 [^st-chatgpt]: Steve Toth, undated guide, read 2026-10-29: 53 ChatGPT conversations (20 signed in, 15 temporary, 18 signed out), HAR captures; relays the OpenAI Help Center on query rewriting; vendor data.
 [^st-linkedin-study]: Steve Toth, 2026-09-10: 60 LinkedIn posts ranking in Google's top 3 for "SEO" keywords with 500+ searches, ~810 keywords, Ahrefs + DataForSEO, US, snapshot 2026-08-24; one niche, not ecommerce; the author's three own posts are one case.
+[^pm-bf26]: Prosperity Media (an SEO agency), Black Friday 2026 in AI Search, white paper (86 pp., Dec 2026, read in full via the PDF the user supplied) and summary post 2026-12-13. Australia; 180 core prompts (90 pairs: naming Black Friday / plain deal question) plus 12 discount-code and 30 research prompts; ChatGPT, Gemini and Google AI Mode as fresh, signed-out searches set to Australia, Claude with web search and no location; three answers per prompt per engine on 15 runs, 1 Oct – 1 Dec 2026: 30,862 answers, 134,796 citations, 98 tracked retailers. Gemini citation lists missing for 1,550 of 7,698 answers. Pages crawled on 1 Dec, after the sale (120 of 314 blocked by bot protection); 728 pages from 20 retailers compared within retailer on 2–3 Dec. Associations only; no comparison with 2025. Figures used: pp. 3–5, 12–18 (pages, age, URLs), 19 (timing), 27 (third-party share), 32–39 (speed, JavaScript, headings, firewalls, markdown), 40–41 (feeds, measurement), 42–44 (claims tested), 46 (engines vs Google top 10).

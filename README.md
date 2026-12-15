@@ -9,8 +9,8 @@ You can drop it into any project as a reference that you or your AI agent can re
 - **36 pages** grouped by task: page types, situations, channels, technical, measurement
 - **54 rules** on one page ([start here](playbook/start-here.md)), each linked to its evidence
 - **37 diagnostic tests** you can repeat on your own data
-- **30 conflicts** where sources disagree, each with the positions, a reading and a working rule
-- **~500 footnoted sources**: vendor documentation from Google, OpenAI, Anthropic and others; Google's web.dev performance course; measured studies and clickstream panels; leak and trial documents; patents; and practitioner research on SEO, analytics, performance and machine-learning methods
+- **31 conflicts** where sources disagree, each with the positions, a reading and a working rule
+- **~510 footnoted sources**: vendor documentation from Google, OpenAI, Anthropic and others; Google's web.dev performance course; measured studies and clickstream panels; leak and trial documents; patents; and practitioner research on SEO, analytics, performance and machine-learning methods
 
 ## How the topics fit together
 
@@ -58,10 +58,10 @@ Every claim carries one of seven confidence labels. Across the playbook, they br
 ```mermaid
 pie showData
     title Claims by confidence label
-    "Measured" : 458
+    "Measured" : 476
     "Practitioner" : 437
     "Official" : 141
-    "Inference" : 71
+    "Inference" : 72
     "From code" : 57
     "From the leak" : 48
     "Patent" : 39
