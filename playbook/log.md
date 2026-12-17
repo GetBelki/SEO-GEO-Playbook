@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+**Update** — Human review: the 4 pages changed by the ChatGPT search anatomy slides stamped `verified` again (Martin Aberastegue).
+**Update** — "Inside a ChatGPT search answer" (LinkedIn post with 16 slides, 2026-12-17; one network capture plus web-app code, read in full): turn classification and tool access, query rewriting, source lanes and in-house indexes, crawl age vs sitemap lastmod, passage start points and interface text (ai-assistants 3, 9, 10, 19); entity records, answer components and ads outside the model (shopping-surfaces 1); paid vs organic tagging (analytics 7); source order on product pages (product-pages 1). The findings it marks "confirmed" were already covered from their original sources. Changed pages lost their `verified` stamp.
 **Update** — Human review: the 2 pages changed by the January 2027 core update pre-announcement stamped `verified` again (Martin Aberastegue).
 **Update** — Google Search Status Dashboard: January 2027 core update pre-announced on 16 December (freshness for longer, more complex questions); the incident history also shows the December 2026 core update released on 2 December but posted only on 16 December ("up to 3 weeks"). Updated the update timeline (rows, notes, patterns: late release posts, Dec spam inside the Dec core rollout) and google-ranking 8. Changed pages lost their `verified` stamp.
 

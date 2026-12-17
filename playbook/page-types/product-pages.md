@@ -4,10 +4,13 @@ title: Product pages
 description: What to do on a product page — factual opening sentence, price, specs and stock as server-rendered text in one main container (never in CSS pseudo-content), model codes as visible text, descriptive titles and URLs, variant URLs and markup, the same facts as the feed, "will it fit?" and use-case copy tested with task-style prompts, reviews and Q&A, own images for Lens and indexing, the page as ad landing page, "confirm and go" for AI visitors, out-of-stock and discontinued products, image and video speed, and checkout and form friction, and which review signals move AI recommendations.
 tags: [seo, geo, product-pages, ecommerce, structured-data, variants, feeds, lens, google-ads, out-of-stock, soft-404, html-extraction, reviews, indexing, rendering, css, performance, lcp, checkout]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-16T07:48:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-12-16T07:52:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-17T14:05:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-17T14:05:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: ma-chatgpt-anatomy
+    resource: "https://www.linkedin.com/feed/update/urn:li:activity:7539311003579150336/"
+    title: "Martín Aberastegue, Inside a ChatGPT search answer (LinkedIn post with 16 slides, 2026-12-17; network capture and web-app code)"
   - id: ms-geo-2026
     resource: "https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works"
     title: "Microsoft Advertising blog (Bing product manager), GEO in 2026: what's changed, what still works (2026-12-09)"
@@ -233,6 +236,7 @@ For anyone writing, templating or auditing a single product page (PDP) that has 
 - ChatGPT judges each candidate by title, URL and a **~202-character snippet starting at the H1**; Gemini takes 80 % of cited passages from the first half of the page.[^chatgpt-retrieval][^gemini-convo] Pattern and before/after: [AI assistants](../how-it-works/ai-assistants.md).
 - Most assistant fetchers read static HTML only, and JSON-LD is stripped on live reads.[^llm-crawler][^chatgpt-retrieval] With no price disclosed, 45 % of agent runs cited a third party instead.[^gm-agents] What you don't state, someone else states for you.
 - **Titles.** Use a template such as "Product | Category" for the long tail and hand-write titles for the top-traffic products: [titles and snippets](../technical/titles-and-snippets.md).
+- **Interface text eats ChatGPT's passage.** On product and price-comparison pages the passage began with breadcrumbs, a price tile and empty form fields before the H1. *Measured, one capture (network traffic and app code, Dec 2026); not yet reproduced.*[^ma-chatgpt-anatomy] **Do:** in the HTML source order put the H1 and a sentence with the product's key facts before breadcrumbs, filters and buy-box controls ([AI assistants](../how-it-works/ai-assistants.md#9-what-each-engine-receives-and-how-chatgpt-scores-it)).
 
 > **Conflict:** Google says you "don't need to write in a specific way just for generative AI search";[^google-ai-guide] the assistant findings above say the opening carries the page — [details](../reference/conflicts.md#googles-guidance-vs-assistant-findings)
 
@@ -394,3 +398,4 @@ Related: [category pages](category-pages.md), [comparison pages and guides](comp
 [^aim-lovesac]: AIM Media House (Deployed), 2026-12-11, read in full: average order value about 75 % of the decline (CEO prepared remarks); AI raised only in prepared remarks, no analyst asked; price cuts and fewer sitewide promotions from September, reverted end of October.
 [^ais-ghost]: AI SEO Tracker founder, X article, 2026-12-15, read in full. Vendor data from the company's own tracker: 773,233 answers on 6 engines, deduplicated to 4,534 queries and 131,381 non-UGC brand citations (core results cross-checked on 20,221 queries). "Named" = the brand appears in the answer text; comparisons are between pages cited in the same answer, "controlling for DR and traffic", but the model and data are not published. Queries are those the tool's customers track (skewed to SaaS, SEO and agency topics); brand-in-title and page type overlap (own official pages carry the brand), so the title effect is not shown to be causal. The article ends with a pitch for the tool.
 [^ms-geo-2026]: Microsoft Advertising blog, 2026-12-09, by a principal product manager at Microsoft Bing, read in full. Guidance follows one fictional agent shopping task (a quiet cat toy under $30, delivered before the weekend, approval before buying). Relays Adobe Analytics: on Black Friday 2026, shoppers arriving at US retail sites from AI converted 68 % better than other visitors (38 % in 2025); Adobe's report not read. The post also promotes Bing Webmaster Tools and Microsoft Clarity features.
+[^ma-chatgpt-anatomy]: Martín Aberastegue, LinkedIn post and attached 16-slide PDF, 2026-12-17, read in full. One capture of ChatGPT web traffic (22 everyday questions; 10 answers counted for retrieved vs cited) plus 9,173 code files of the web app, December 2026, Germany. The slides mark findings "confirmed" (matching published work by DEJAN, Seer Interactive, Resoneo/Oncrawl, Steve Toth, Metehan Yeşilyurt, Natzir Turrado) or "new" (this capture alone; the author asks readers to test them). Small samples; the author maintains this playbook.
