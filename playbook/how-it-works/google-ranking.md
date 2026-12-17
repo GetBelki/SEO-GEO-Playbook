@@ -4,10 +4,13 @@ title: How Google ranks
 description: Section-level quality scores, new URLs inheriting their section's average, click memory per query and page (NavBoost, RankEmbed, rerankers), exact-term scoring, host caps, indexing as a quality decision, what core-update winners share, and what patents say about site quality, navigational queries, click thresholds and freshness, plus manual actions for site reputation abuse, brand size, spam losses carrying over to AI answers, and Preferred Sources.
 tags: [seo, google, google-leak, navboost, quality, indexing, core-updates, patents, freshness, spam, manual-actions, preferred-sources]
 status: stable
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-26T11:16:00Z }
-verified: { by: human:martin-aberastegue, at: 2026-11-26T11:16:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-17T08:10:00Z }
+verified: { by: human:martin-aberastegue, at: 2026-12-17T08:11:00Z }
 stale_after: 2027-04-28T00:00:00Z
 sources:
+  - id: status-jan2027
+    resource: "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"
+    title: "Google Search Status Dashboard, January 2027 core update (pre-announced 2026-12-16)"
   - id: g-ranking-systems
     resource: "https://developers.google.com/search/docs/appearance/ranking-systems-guide"
     title: "Google Search Central, A guide to Google Search ranking systems (read 2026-11-26)"
@@ -205,6 +208,7 @@ Patents show what Google has built, not what it uses today. Names are reliable; 
 ## 8. What counts as a content change
 - Google's historical-data patent weighs changes by where they happen: edits to boilerplate, navigation, ads, scripts, comments and date tags count little; changes to the title and main content count more; and for some queries, pages that haven't changed rank better. *Patent (US 7,346,839, likely expired); the 2024 leak's `lastSignificantUpdate` and its several date attributes support the concept.*[^sbs-freshness]
 - **Do:** refresh the main content substantively when facts change; don't bump dates or swap boilerplate to look fresh; don't force freshness on evergreen queries. Assistants show a similar recency preference: see [AI assistants](ai-assistants.md#8-assistants-cite-fresher-content-than-search).
+- **The January 2027 core update names freshness.** Google pre-announced it as focusing on "how our systems evaluate content, including freshness, especially when people ask longer, more complex questions". *Official; no detail on what counts as fresh.*[^status-jan2027] Nothing here changes the rule above: update the main content when facts change, don't bump dates ([update timeline](../reference/google-updates-timeline.md)).
 
 ## 9. Spam handling, brand size and Preferred Sources
 - **Site reputation abuse is a manual action.** By Lily Ray's account of Google staff at a March 2025 meetup, site reputation abuse was handled by manual actions, not algorithmically; it applies only when content is third-party **and** abuses the host site's signals; using freelancers is not a violation. *Relayed (her account of Google staff statements, March 2025); check against the current spam policy before relying on it.*[^lr-gsc-meetup]
@@ -302,3 +306,4 @@ Related: [Google AI features](google-ai-features.md), [AI assistants](ai-assista
 [^rs-twiddlers]: Resoneo, Nov 2026: 2018 internal document ("more than 65" twiddlers in web search; predoc and lazy twiddlers; actions boost, filter, max_total, stride); 120 twiddler names in internal schemas by family (shopping includes specialty merchants, deals, product tags, categorical refinements); DMCA demotion applies domain-wide past a volume of valid notices; freshness reads page and estimated content dates; repeat-query demotion of already-seen results. No boost values given.
 [^rs-signals]: Resoneo, Nov 2026: 2024 leak (RankLab features, index modules), Oct 2023 trial transcript and the remedies opinion: 305 signal sets (167 per result, 138 per query); 48 apply to a web page, 31 of them score it; 34 serve generative AI; families include rankers, quality and authority (expertise, authenticity, topic authority, hidden gems, human voices), demotions, freshness and personalisation; RankBrain rereads only the top results; "specialty merchants" applies to brands selling online. Only the first half of the page (100,000 of 202,000 characters) was read.
 [^g-ranking-systems]: Google Search Central, A guide to Google Search ranking systems, read 2026-11-26: current systems (BERT, crisis information, deduplication, exact match domain, freshness, link analysis and PageRank, local news, MUM not used for general ranking, neural matching, original content, removal-based demotion, passage ranking, RankBrain, reliable information, reviews, site diversity, spam detection incl. SpamBrain); retired (helpful content, folded into core in March 2024; Hummingbird; Panda, 2015; Penguin, 2016); systems work at page level with some site-wide signals; site diversity generally no more than two listings per site, subdomains treated as the root domain.
+[^status-jan2027]: Google Search Status Dashboard, incident fU879N8NogSGvAqh2dqp, posted 2026-12-16 14:51 PST, read 2026-12-17: pre-announcement of the January 2027 core update, all locations and languages; no release date or rollout length given.

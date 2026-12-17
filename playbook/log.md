@@ -1,5 +1,15 @@
 # Log
 
+## 2026-12-17
+
+**Update** — Human review: the 2 pages changed by the January 2027 core update pre-announcement stamped `verified` again (Martin Aberastegue).
+**Update** — Google Search Status Dashboard: January 2027 core update pre-announced on 16 December (freshness for longer, more complex questions); the incident history also shows the December 2026 core update released on 2 December but posted only on 16 December ("up to 3 weeks"). Updated the update timeline (rows, notes, patterns: late release posts, Dec spam inside the Dec core rollout) and google-ranking 8. Changed pages lost their `verified` stamp.
+
+## 2026-12-16
+
+**Update** — Human review: the 4 pages changed by the Microsoft "GEO in 2026" post stamped `verified` again (Martin Aberastegue).
+**Update** — Microsoft Advertising blog "GEO in 2026" (Bing product manager, 2026-12-09, read in full): conditions next to claims and agents declining unverifiable purchases (product-pages 4), fan-out and grounding trade-offs (ai-assistants 13), Citation Share, Clarity Citations dashboard, top crawl errors and DisallowExtended's third-party services (ai-crawlers-and-controls, Bing and Copilot), Adobe's Black Friday 2026 AI conversion figure relayed (conflicts: does AI traffic convert better). Changed pages lost their `verified` stamp.
+
 ## 2026-12-15
 
 **Update** — Human review: the 3 pages changed by the ghost-citation study stamped `verified` again (Martin Aberastegue).
